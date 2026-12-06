@@ -1,0 +1,1205 @@
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:14.697+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:14.697+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:14.721+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:14.721+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:14.725+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:14.726+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:14.726+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:14.735+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:14.735+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:14.894+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.015+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.016+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.054+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.055+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.056+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.058+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.058+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.063+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.063+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.176+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.351+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.351+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.393+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.393+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.406+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.407+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.408+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.411+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.416+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.468+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.651+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.651+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.711+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.713+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.725+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.731+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.736+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.737+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.738+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.763+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.945+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:15.945+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.022+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.024+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.043+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.043+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.060+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.059+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.059+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.064+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.216+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.216+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.311+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.329+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.346+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.346+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.368+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.368+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.371+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.371+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.499+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.499+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.599+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.618+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.650+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.650+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.677+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.677+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.679+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.679+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.774+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.774+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.867+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.906+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.948+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.948+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.972+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.977+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.977+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:16.977+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.051+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.051+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.130+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.178+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.246+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.251+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.261+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.280+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.280+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.281+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.339+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.346+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.399+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.454+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.557+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.557+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.567+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.587+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.587+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.596+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.631+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.637+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.671+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.725+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.853+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.859+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.865+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.896+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.896+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.896+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.921+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.927+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.930+01:00  INFO 17115 --- [faulty-shop] [http-nio-8080-exec-6] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/shop (PostgreSQL 18.7)
+2026-12-06T23:26:17.947+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.997+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.145+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.145+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.145+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.202+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.203+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.203+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+

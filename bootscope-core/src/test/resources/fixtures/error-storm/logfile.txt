@@ -1,0 +1,1240 @@
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-427 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.162+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-447
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-447 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.172+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-444
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-444 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.183+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-441
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-441 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.193+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-417
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-417 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.204+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-489
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-489 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.214+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-498
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-498 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.225+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-492
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-492 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.235+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-450
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-450 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.245+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-468
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-468 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.256+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-461
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-461 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.266+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-456
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-456 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.278+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-432
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-432 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.289+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-426
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-426 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.300+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-420
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-420 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.312+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-498
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-498 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.323+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-455
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-455 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.334+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-457
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-457 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.344+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-415
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-415 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.356+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-487
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-487 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.367+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-431
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-431 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.378+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-406
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-406 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.388+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-422
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-422 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.400+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-409
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-409 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.412+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-477
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-477 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.423+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-494
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-494 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.435+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-405
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-405 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.446+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-457
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-457 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.457+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-488
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-488 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.469+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-457
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-457 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.480+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-434
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-434 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.490+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-459
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-459 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.501+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-411
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-411 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.511+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-428
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-428 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.522+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-473
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-473 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.533+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-476
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-476 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.544+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-426
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-426 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.554+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-414
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-414 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.566+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-454
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-454 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.578+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-495
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-495 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.589+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-405
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-405 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.599+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-455
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-455 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.610+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-471
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-471 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.620+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-486
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-486 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.631+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-481
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-481 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.643+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-436
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-436 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.654+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-432
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-432 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.664+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-431
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-431 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.675+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-441
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-441 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.686+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-488
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-488 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.699+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-484
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-484 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.710+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-461
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-461 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.720+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-441
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-441 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.732+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-478
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-478 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.745+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-413
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-413 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.756+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-421
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-421 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.767+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-492
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-492 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.778+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-493
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-493 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.791+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-477
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-477 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.802+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-478
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-478 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.812+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-494
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-494 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.823+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-429
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-429 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.834+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-468
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-468 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.844+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-437
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-437 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.854+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-492
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-492 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.865+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-436
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-436 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.875+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-443
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-443 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.886+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-441
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-441 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.897+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-446
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-446 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.909+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-449
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-449 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.920+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-485
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-485 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.930+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-426
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-426 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.942+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-423
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-423 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.954+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-406
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-406 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.966+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-434
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-434 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.977+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-461
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-461 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.988+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-478
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-478 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:22.998+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-403
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-403 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.009+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-473
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-473 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.020+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-409
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-409 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.032+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-490
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-490 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.042+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-447
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-447 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.053+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-448
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-448 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.063+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-423
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-423 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.074+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-423
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-423 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.084+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-435
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-435 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.095+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-487
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-487 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.106+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-435
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-435 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.119+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-487
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-487 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.131+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-439
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-439 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.142+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-432
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-432 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.152+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-431
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-431 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.165+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-434
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-434 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.177+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-464
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-464 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.188+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-406
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-406 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.198+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-416
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-416 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.211+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-451
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-451 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.222+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-449
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-449 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.233+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-469
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-469 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.244+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-428
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-428 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.255+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-418
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-418 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.265+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-414
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-414 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.276+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-469
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-469 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.286+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-479
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-479 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.298+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-418
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-418 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.308+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-408
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-408 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.319+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-449
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-449 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.331+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-447
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-447 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.344+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-488
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-488 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.356+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-412
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-412 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.367+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-438
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-438 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.378+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-402
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-402 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.389+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-452
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-452 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.400+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-412
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-412 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.411+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-484
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-484 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.422+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-442
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-442 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.433+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-409
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-409 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.444+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-498
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-498 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.455+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-495
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-495 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.467+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-410
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-410 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.478+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-477
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-477 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.489+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-417
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-417 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.500+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-462
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-462 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.512+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-428
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-428 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.528+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-412
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-412 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.538+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-478
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-478 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.549+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-465
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-465 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.560+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-440
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-440 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.570+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-417
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-417 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.572+01:00  INFO 17115 --- [faulty-shop] [http-nio-8080-exec-1] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/shop (PostgreSQL 18.7)
+2026-12-06T23:27:23.581+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-473
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-473 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.591+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-448
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-448 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.601+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-428
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-428 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.613+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-403
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-403 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.626+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-414
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-414 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.637+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-475
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-475 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.647+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-488
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-488 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.659+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-411
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-411 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.669+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-436
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-436 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.681+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-449
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-449 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.694+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-448
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-448 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.704+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-467
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-467 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.715+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-443
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-443 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.726+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-431
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-431 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.737+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-472
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-472 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.749+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-413
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-413 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.761+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-401
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-401 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.772+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-434
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-434 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.783+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-415
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-415 not found in warehouse WH-1
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.793+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-485
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-485 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.804+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-489
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-489 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.815+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-461
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-461 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.826+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-432
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-432 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.836+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-470
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-470 not found in warehouse WH-3
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.847+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-402
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-402 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:27:23.857+01:00 ERROR 17115 --- [faulty-shop] [inventory-sync] i.g.nokibuzz.faultyshop.faults.Faults    : Inventory sync failed for sku-455
+
+io.github.nokibuzz.faultyshop.faults.Faults$InventorySyncException: SKU sku-455 not found in warehouse WH-2
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$errorStorm$4(Faults.java:109) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$loop$6(Faults.java:163) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.faults.Faults.lambda$start$7(Faults.java:179) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+

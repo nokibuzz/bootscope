@@ -17,4 +17,10 @@ class BootscopeCliApplicationTest {
                 "--bootscope.targets[1]=pay=http://localhost:8082/actuator",
                 "--bootscope.max-response-tokens=500");
     }
+
+    @Test
+    void translatesConfigArgument() {
+        assertThat(BootscopeCliApplication.translateArgs(new String[] {"--config", "ops.yml", "--target=http://x/actuator"}))
+                .containsExactly("--bootscope.config=ops.yml", "--bootscope.targets[0]=http://x/actuator");
+    }
 }

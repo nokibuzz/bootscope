@@ -1,1 +1,1 @@
-{"availableTags":[],"baseUnit":"threads","description":"The current number of live threads including both daemon and non-daemon threads","measurements":[{"statistic":"VALUE","value":31.0}],"name":"jvm.threads.live"}
+{"availableTags":[],"baseUnit":"threads","description":"The current number of live threads including both daemon and non-daemon threads","measurements":[{"statistic":"VALUE","value":39.0}],"name":"jvm.threads.live"}

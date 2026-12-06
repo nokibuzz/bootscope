@@ -1,0 +1,1 @@
+{"availableTags":[],"baseUnit":"seconds","description":"The uptime of the Java virtual machine","measurements":[{"statistic":"VALUE","value":50.539}],"name":"process.uptime"}

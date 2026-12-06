@@ -9,8 +9,9 @@ import org.springframework.boot.context.properties.EnableConfigurationProperties
 /**
  * Standalone Bootscope MCP server over stdio.
  *
- * <p>Usage: {@code java -jar bootscope.jar --target http://localhost:8080/actuator}. Repeat
- * {@code --target name=url} for several apps.
+ * <p>Usage: {@code java -jar bootscope.jar --target http://localhost:8080/actuator}, or
+ * {@code --config bootscope.yml} for several apps, auth and policy. {@code --target} can be repeated
+ * and combined with {@code --config}.
  */
 @SpringBootApplication
 @EnableConfigurationProperties(BootscopeProperties.class)
@@ -35,8 +36,16 @@ public class BootscopeCliApplication {
             } else if (a.startsWith("--target=")) {
                 value = a.substring("--target=".length());
             }
+            String config = null;
+            if (a.equals("--config") && i + 1 < args.length) {
+                config = args[++i];
+            } else if (a.startsWith("--config=")) {
+                config = a.substring("--config=".length());
+            }
             if (value != null) {
                 out.add("--bootscope.targets[" + index++ + "]=" + value);
+            } else if (config != null) {
+                out.add("--bootscope.config=" + config);
             } else {
                 out.add(a);
             }

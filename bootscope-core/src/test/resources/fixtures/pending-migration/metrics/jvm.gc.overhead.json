@@ -1,0 +1,1 @@
+{"availableTags":[],"description":"An approximation of the percent of CPU time used by GC activities over the last lookback period or since monitoring began, whichever is shorter, in the range [0..1]","measurements":[{"statistic":"VALUE","value":0.0023140363750919057}],"name":"jvm.gc.overhead"}

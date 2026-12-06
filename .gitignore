@@ -10,3 +10,5 @@
 .DS_Store
 .env
 .env.*
+/logs/
+/demo/faulty-shop/logs/

@@ -1,0 +1,842 @@
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.281+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.339+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.346+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.399+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.454+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.557+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.557+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.567+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.587+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.587+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.596+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.631+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.637+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.671+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.725+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.853+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.859+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.865+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.896+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.896+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.896+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.921+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.927+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.930+01:00  INFO 17115 --- [faulty-shop] [http-nio-8080-exec-6] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/shop (PostgreSQL 18.7)
+2026-12-06T23:26:17.947+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:17.997+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.145+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.145+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.145+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.202+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.203+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.203+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.217+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.217+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.231+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.274+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.434+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.434+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.434+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.502+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.503+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.503+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.512+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.512+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.519+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.549+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.717+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.717+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.717+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.792+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.792+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.792+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.801+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.810+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.810+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.832+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.999+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.999+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:18.999+01:00 ERROR 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.ShopController     : Payment authorization failed
+
+java.net.ConnectException: Connection refused: payments.internal:8443
+	at io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient.authorize(PaymentGatewayClient.java:25) ~[!/:0.1.0-SNAPSHOT]
+	at io.github.nokibuzz.faultyshop.shop.CheckoutService.lambda$checkout$1(CheckoutService.java:51) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-12-06T23:26:19.104+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.CheckoutService    : Checkout 0a5a5746 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.104+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.CheckoutService    : Checkout aeafa01e timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.116+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout c7c514aa timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.286+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout 2a86b259 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.286+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.CheckoutService    : Checkout 97d9c014 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.287+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.CheckoutService    : Checkout c69e27ff timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.385+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout c5b2a4b5 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.385+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.CheckoutService    : Checkout 58c460e3 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.410+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.CheckoutService    : Checkout 193210ac timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.410+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.CheckoutService    : Checkout 08f1a77e timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.410+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.CheckoutService    : Checkout 2ef7225d timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.410+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout 59a0bd94 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.410+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.CheckoutService    : Checkout 88b1d24c timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.580+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.CheckoutService    : Checkout d50c0dd7 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.580+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.CheckoutService    : Checkout 4ef0db44 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.580+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout 91c35308 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.682+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout 8696433c timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.682+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.CheckoutService    : Checkout 8f330db3 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.724+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.CheckoutService    : Checkout cad453a0 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.724+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout d7b4900a timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.724+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.CheckoutService    : Checkout f8f6303c timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.724+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.CheckoutService    : Checkout 7b785175 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.725+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.CheckoutService    : Checkout b3c23e47 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.884+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.CheckoutService    : Checkout acbf54da timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.884+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout a5c7c54b timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.883+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout 4a7f6c95 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.970+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.CheckoutService    : Checkout 93ae0896 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:19.970+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.CheckoutService    : Checkout c28adc54 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.038+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout a2f5ff48 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.043+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout f3aa6323 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.043+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout 1579fad9 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.043+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.CheckoutService    : Checkout 0e473c08 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.047+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.CheckoutService    : Checkout 8622e8fc timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.177+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout 4228e68b timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.177+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout e75b166b timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.177+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.CheckoutService    : Checkout a1b805eb timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.247+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout 3431bdf4 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.247+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.CheckoutService    : Checkout c1ca9712 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.325+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout 7e6e9bcd timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.338+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.CheckoutService    : Checkout a35b1476 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.339+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.CheckoutService    : Checkout 3d0fe96d timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.339+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.CheckoutService    : Checkout 1b8cd646 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.339+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.CheckoutService    : Checkout f0c7ab20 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.465+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout 52a7621b timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.465+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout 63be8ed1 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.465+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.CheckoutService    : Checkout 0bfd10de timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.537+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout fb38bdae timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.537+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.CheckoutService    : Checkout f5e876f2 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.618+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.CheckoutService    : Checkout d74c3e8e timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.648+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout 7b0a4286 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.648+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout 9976e832 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.648+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.CheckoutService    : Checkout de7ac116 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.648+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.CheckoutService    : Checkout 1e109250 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.758+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout ebe37194 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.758+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout de484ed0 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.758+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.CheckoutService    : Checkout d8930dd2 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.820+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout 23317297 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.820+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout 5d1d9546 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.898+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.CheckoutService    : Checkout f73b9490 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.944+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout f14b2024 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.945+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.CheckoutService    : Checkout 42b27d9c timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.945+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.CheckoutService    : Checkout 146564a3 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:20.945+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.CheckoutService    : Checkout 41e95676 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.038+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.CheckoutService    : Checkout 31cab708 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.038+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout c396079e timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.038+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.CheckoutService    : Checkout ad881b8b timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.100+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.CheckoutService    : Checkout 278b1b46 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.100+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout b3778658 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.176+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.CheckoutService    : Checkout abf1f9aa timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.235+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout 981de29e timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.235+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout c8c14e2b timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.235+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout efd70bf8 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.235+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.CheckoutService    : Checkout 0e8f8bc6 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.320+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.CheckoutService    : Checkout c7cc36fa timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.327+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.CheckoutService    : Checkout 3fc8799b timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.327+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.CheckoutService    : Checkout fe659d98 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.383+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout babd0aeb timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.383+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout ac268d5c timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.447+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.CheckoutService    : Checkout 52b4e2ee timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.524+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout 058a4aec timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.524+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout db5f21ac timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.524+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.CheckoutService    : Checkout b9f6784e timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.524+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout 6b8cc410 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.596+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.CheckoutService    : Checkout 86f34eab timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.603+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.CheckoutService    : Checkout 4f55b039 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.603+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.CheckoutService    : Checkout 165b145a timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.664+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.CheckoutService    : Checkout 0b9826af timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.664+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout c0329def timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.720+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.CheckoutService    : Checkout 715c382a timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.819+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout 6ec6002e timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.819+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.CheckoutService    : Checkout 7468a6d1 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.819+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout 85c51325 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.819+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout 40ea0171 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.877+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout 87998052 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.888+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.CheckoutService    : Checkout f331fe63 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.888+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.CheckoutService    : Checkout 9bc8eb8e timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.942+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout ee790be6 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.942+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout 788c8c24 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:21.989+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout c1e49e8c timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.108+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout be556a66 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.108+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.CheckoutService    : Checkout a48004d7 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.108+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout 34e275d4 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.108+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout 673808b6 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.152+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.CheckoutService    : Checkout 18a2971c timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.171+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.CheckoutService    : Checkout 95e2ce5c timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.171+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.CheckoutService    : Checkout 8b50d427 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.219+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.CheckoutService    : Checkout 00535369 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.219+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.CheckoutService    : Checkout 4100e145 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.258+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.CheckoutService    : Checkout 6e7a1ad8 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.399+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.CheckoutService    : Checkout c51466a7 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.399+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.CheckoutService    : Checkout 5587cfa9 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.399+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout 6384c265 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.399+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout 3ff3b68d timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.429+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.CheckoutService    : Checkout 29ad0afa timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.449+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.CheckoutService    : Checkout b5f6abae timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.452+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout 6f6c4d31 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.494+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout 7a0cdd08 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.494+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.CheckoutService    : Checkout 76c403bb timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.521+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout 01ed7d23 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.690+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout 7ee92723 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.690+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout e29ed4ec timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.690+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout bf188848 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.690+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.CheckoutService    : Checkout d49ca642 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.709+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.CheckoutService    : Checkout 7c68f083 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.730+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.CheckoutService    : Checkout a16eef70 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.731+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.CheckoutService    : Checkout 77e0b4a6 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.770+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.CheckoutService    : Checkout 61b56d3e timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.771+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.CheckoutService    : Checkout ec1b89d9 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.789+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout 5ab67db9 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.983+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.CheckoutService    : Checkout eda857fe timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.984+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.CheckoutService    : Checkout eacad084 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.985+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout a8857b26 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.985+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout ddfa186a timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:22.991+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout 8059258e timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.018+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout 5f092b82 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.018+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.CheckoutService    : Checkout 0faee1ec timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.060+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout 3e48469b timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.060+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout b29985f9 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.068+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout c7a766ec timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.293+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout 4c8aadcb timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.293+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout 30e6fc99 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.294+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout f84fc2a2 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.294+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.CheckoutService    : Checkout ec465a5a timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.294+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.CheckoutService    : Checkout b75397e3 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.314+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout 8be8aa10 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.314+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout 99d9f6e7 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.348+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout f1fca09a timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.348+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.CheckoutService    : Checkout eaddef31 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.349+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout 30fbb563 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.603+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout 9c9b4a0e timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.603+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.CheckoutService    : Checkout b23ba0a3 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.604+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.CheckoutService    : Checkout 939563c5 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.605+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout d52d760b timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.605+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.CheckoutService    : Checkout 60837d16 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.618+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.CheckoutService    : Checkout 12710e74 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.618+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout 5c59edb5 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.661+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout 3cd14e29 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.661+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.CheckoutService    : Checkout e5ff40c7 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.661+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout d8d02f25 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.914+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout 0d68fb08 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.915+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.CheckoutService    : Checkout 96e50456 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.916+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout 2d5229c6 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.916+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.CheckoutService    : Checkout 13af20bc timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.916+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.CheckoutService    : Checkout c12328b6 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.927+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout 3c356d5b timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.928+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.CheckoutService    : Checkout 90d58ec0 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.971+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout 5f16f410 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.971+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout a4910383 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:23.971+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout 46bd2366 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.227+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout 10f30076 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.228+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout ef206569 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.228+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.CheckoutService    : Checkout 577b7adf timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.233+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout d466887f timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.233+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.CheckoutService    : Checkout 742fc100 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.243+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout 35b74a35 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.244+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.CheckoutService    : Checkout 60c43085 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.287+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.CheckoutService    : Checkout 90cfb134 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.288+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.CheckoutService    : Checkout 1f0dd593 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.289+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout bf475887 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.550+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout e571c22c timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.553+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.CheckoutService    : Checkout eee61c20 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.553+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout bec03455 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.553+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.CheckoutService    : Checkout 21df4991 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.553+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.CheckoutService    : Checkout ec9ff57b timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.568+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout 6989aa93 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.568+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.CheckoutService    : Checkout 0eb71396 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.604+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.CheckoutService    : Checkout 6ea8b710 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.608+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.CheckoutService    : Checkout 4691c994 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.610+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.CheckoutService    : Checkout f082bcc8 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.864+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout 543e47fe timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.865+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.CheckoutService    : Checkout 42471836 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.871+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout d1bc151c timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.872+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.CheckoutService    : Checkout 8f3fb227 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.872+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout c770cf1d timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.880+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout e1a6d52a timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.884+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.CheckoutService    : Checkout b6eca283 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.913+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.CheckoutService    : Checkout 9281c45c timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.920+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout 9f95f089 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:24.922+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.CheckoutService    : Checkout 6135b139 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.165+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout 6bbc117d timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.166+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.CheckoutService    : Checkout 9aec4ff0 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.187+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.CheckoutService    : Checkout 91a072fd timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.187+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.CheckoutService    : Checkout 033e493e timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.187+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout bd7998f6 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.203+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout d5621bb2 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.203+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.CheckoutService    : Checkout 17006951 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.235+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.CheckoutService    : Checkout 2f7dda16 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.248+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.CheckoutService    : Checkout 49c97c50 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.251+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout 9650e1f5 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.491+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout 74280c55 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.493+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout fbd3fb1b timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.535+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.CheckoutService    : Checkout 8183445c timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.535+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout 20db775f timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.538+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.CheckoutService    : Checkout d48a094c timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.552+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.CheckoutService    : Checkout b679b8bf timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.552+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout aea95b8f timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.592+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.CheckoutService    : Checkout f5bfcb7e timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.592+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout 43f421cb timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.594+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.CheckoutService    : Checkout 89e21450 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.877+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout 2a577f1c timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.877+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.CheckoutService    : Checkout 395bbe1e timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.921+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.CheckoutService    : Checkout 2af40bc7 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.928+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout 6a38cf35 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.928+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.CheckoutService    : Checkout 83ec5d79 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.972+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.CheckoutService    : Checkout e7a49d3d timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.973+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.CheckoutService    : Checkout 3797c0fe timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.975+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.CheckoutService    : Checkout 6eaae60d timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.975+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout 4d3e4027 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:25.981+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.CheckoutService    : Checkout 37bd8634 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:26.225+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout d9f41ad1 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:26.237+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.CheckoutService    : Checkout 278d9591 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:26.271+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-3] i.g.n.faultyshop.shop.CheckoutService    : Checkout 8503a18b timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:26.277+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.CheckoutService    : Checkout 66751846 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:26.279+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout 1259d03a timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:26.302+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.CheckoutService    : Checkout 6a6d69b1 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:26.302+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout 91c5bbed timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:26.312+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-9] i.g.n.faultyshop.shop.CheckoutService    : Checkout 34400f01 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:26.313+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout fca44859 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:26.313+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.CheckoutService    : Checkout 466232f5 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:26.485+01:00  INFO 17115 --- [faulty-shop] [http-nio-8080-exec-10] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/shop (PostgreSQL 18.7)
+2026-12-06T23:26:26.520+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.CheckoutService    : Checkout 3c16bc3a timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:26.536+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.CheckoutService    : Checkout 1f410171 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:26.575+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-4] i.g.n.faultyshop.shop.CheckoutService    : Checkout afbed15a timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:26.594+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-1] i.g.n.faultyshop.shop.CheckoutService    : Checkout 4196c918 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:26.597+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.CheckoutService    : Checkout 7fcaa2be timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:26.611+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout 935780b8 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:26.612+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-5] i.g.n.faultyshop.shop.CheckoutService    : Checkout 58758a15 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:26.632+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-8] i.g.n.faultyshop.shop.CheckoutService    : Checkout 11b0a4d7 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:26.633+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-10] i.g.n.faultyshop.shop.CheckoutService    : Checkout e60f1e94 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:26.634+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-2] i.g.n.faultyshop.shop.CheckoutService    : Checkout 820bb6bf timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:26.797+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-7] i.g.n.faultyshop.shop.CheckoutService    : Checkout e24eb471 timed out after 5 ms waiting for payment authorization
+2026-12-06T23:26:26.824+01:00  WARN 17115 --- [faulty-shop] [http-nio-8080-exec-6] i.g.n.faultyshop.shop.CheckoutService    : Checkout 8d161cbe timed out after 5 ms waiting for payment authorization

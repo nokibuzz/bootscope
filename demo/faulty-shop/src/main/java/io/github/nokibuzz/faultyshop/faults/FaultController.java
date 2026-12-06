@@ -1,11 +1,11 @@
 package io.github.nokibuzz.faultyshop.faults;
 
-import io.github.nokibuzz.faultyshop.shop.InventoryService;
-import io.github.nokibuzz.faultyshop.shop.PaymentGatewayClient;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
+import org.springframework.core.env.Environment;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.DeleteMapping;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -15,36 +15,66 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 /**
- * Switches faults on. This endpoint is the demo's "chaos" control; the agent under evaluation is not
+ * Switches faults on and off. This is the demo's "chaos" control. The agent under evaluation is not
  * told about it.
  */
 @RestController
 @RequestMapping("/faults")
 public class FaultController {
 
-    static final List<String> FAULTS = List.of("deadlock", "thread-pool-exhaustion");
+    /** Fault number from the brief -> name. */
+    static final Map<Integer, String> FAULTS = new LinkedHashMap<>();
 
-    private final InventoryService inventory;
-    private final PaymentGatewayClient gateway;
+    static {
+        FAULTS.put(1, "memory-leak");
+        FAULTS.put(2, "deadlock");
+        FAULTS.put(3, "thread-pool-exhaustion");
+        FAULTS.put(4, "slow-consumer");
+        FAULTS.put(5, "pending-migration");
+        FAULTS.put(6, "connection-leak");
+        FAULTS.put(7, "downstream-down");
+        FAULTS.put(8, "wrong-property");
+        FAULTS.put(9, "error-storm");
+        FAULTS.put(10, "gc-pressure");
+    }
+
+    private final Faults faults;
     private final Set<String> active = ConcurrentHashMap.newKeySet();
 
-    public FaultController(InventoryService inventory, PaymentGatewayClient gateway) {
-        this.inventory = inventory;
-        this.gateway = gateway;
+    public FaultController(Faults faults, Environment env) {
+        this.faults = faults;
+        if (env.matchesProfiles("pending-migration")) {
+            active.add("pending-migration");
+        }
     }
 
     @GetMapping
     public Map<String, Object> list() {
-        return Map.of("available", FAULTS, "active", Set.copyOf(active));
+        return Map.of("available", FAULTS, "active", Set.copyOf(active),
+                "note", "pending-migration is a profile: start the app with --spring.profiles.active=pending-migration");
     }
 
     @PostMapping("/{fault}")
     public ResponseEntity<Map<String, Object>> enable(@PathVariable String fault) {
+        if (active.contains(fault)) {
+            return ResponseEntity.ok(Map.of("enabled", fault, "note", "already active"));
+        }
         switch (fault) {
-            case "deadlock" -> startDeadlock();
-            case "thread-pool-exhaustion" -> startPoolExhaustion();
+            case "memory-leak" -> faults.memoryLeak();
+            case "deadlock" -> faults.deadlock();
+            case "thread-pool-exhaustion" -> faults.threadPoolExhaustion();
+            case "slow-consumer" -> faults.slowConsumer();
+            case "connection-leak" -> faults.connectionLeak();
+            case "downstream-down" -> faults.downstreamDown();
+            case "wrong-property" -> faults.wrongProperty();
+            case "error-storm" -> faults.errorStorm();
+            case "gc-pressure" -> faults.gcPressure();
+            case "pending-migration" -> {
+                return ResponseEntity.badRequest().body(Map.of("error",
+                        "pending-migration is a profile: restart with --spring.profiles.active=pending-migration"));
+            }
             default -> {
-                return ResponseEntity.badRequest().body(Map.of("error", "unknown fault", "available", FAULTS));
+                return ResponseEntity.badRequest().body(Map.of("error", "unknown fault", "available", List.copyOf(FAULTS.values())));
             }
         }
         active.add(fault);
@@ -53,45 +83,14 @@ public class FaultController {
 
     @DeleteMapping("/{fault}")
     public ResponseEntity<Map<String, Object>> disable(@PathVariable String fault) {
-        if (fault.equals("deadlock")) {
-            return ResponseEntity.status(409).body(Map.of("error", "a deadlock cannot be undone; restart the app"));
-        }
-        if (fault.equals("thread-pool-exhaustion")) {
-            gateway.setHang(false);
+        try {
+            faults.reset(fault);
+        } catch (IllegalArgumentException e) {
+            return ResponseEntity.status(409).body(Map.of("error", e.getMessage()));
+        } catch (Exception e) {
+            return ResponseEntity.internalServerError().body(Map.of("error", e.toString()));
         }
         active.remove(fault);
         return ResponseEntity.ok(Map.of("disabled", fault));
-    }
-
-    /** Fault 2: two business threads take the same two monitors in opposite order. */
-    private void startDeadlock() {
-        Thread a = new Thread(() -> {
-            try {
-                inventory.reserve("sku-1", 1, 200);
-            } catch (InterruptedException ignored) {
-                Thread.currentThread().interrupt();
-            }
-        }, "order-reservation");
-        Thread b = new Thread(() -> {
-            try {
-                inventory.reprice("sku-1", 1899, 200);
-            } catch (InterruptedException ignored) {
-                Thread.currentThread().interrupt();
-            }
-        }, "price-sync");
-        a.setDaemon(true);
-        b.setDaemon(true);
-        a.start();
-        b.start();
-        // Later stock requests also block behind the deadlocked stock lock.
-    }
-
-    /**
-     * Fault 3: the payment gateway hangs, like a downstream call without a timeout. With traffic
-     * running ({@code traffic.sh}), the 8 checkout workers fill up, then the queue, then request
-     * threads wait and finally requests get 503.
-     */
-    private void startPoolExhaustion() {
-        gateway.setHang(true);
     }
 }

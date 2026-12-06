@@ -1,0 +1,1 @@
+{"availableTags":[],"description":"The \"recent cpu usage\" for the Java Virtual Machine process","measurements":[{"statistic":"VALUE","value":0.06175040062773426}],"name":"process.cpu.usage"}

@@ -1,0 +1,30 @@
+# Bootscope configuration example. Start with: java -jar bootscope.jar --config bootscope.yml
+# Secrets never go in this file. Auth blocks take environment variable NAMES only.
+
+targets:
+  orders:
+    actuator: http://localhost:8081/actuator
+    environment: dev
+    auth: { type: bearer, token-env: ORDERS_ACTUATOR_TOKEN }
+  payments:
+    actuator: https://payments.internal:8443/actuator
+    environment: prod            # prod or production: actions are always off
+    auth: { type: basic, username-env: PAYMENTS_ACTUATOR_USER, password-env: PAYMENTS_ACTUATOR_PASSWORD }
+  search:
+    actuator: http://localhost:8083/manage
+    auth: { type: header, header: X-Api-Key, value-env: SEARCH_ACTUATOR_KEY }
+
+policy:
+  actions: disabled              # disabled | confirm (v0.1 has no action tools yet)
+  mask: [".*iban.*", ".*card.*"] # added to the built-in secret patterns
+  max-response-tokens: 800       # budget per tool answer (about 4 characters per token)
+  rate-limit-per-minute: 30      # per tool and target
+
+tools:
+  disabled: [config_property]    # switch off tools you do not want agents to use
+
+audit:
+  enabled: true
+  file: ~/.bootscope/audit.jsonl # one JSON line per call, never the content
+
+dump-dir: ~/.bootscope/dumps

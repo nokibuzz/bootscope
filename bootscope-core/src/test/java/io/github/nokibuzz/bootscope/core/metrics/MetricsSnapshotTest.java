@@ -58,4 +58,69 @@ class MetricsSnapshotTest {
         assertThat(MetricQuery.of("jvm.memory.used", "area:heap").path())
                 .isEqualTo("/metrics/jvm.memory.used?tag=area%3Aheap");
     }
+
+    @Test
+    void connectionLeakShowsThreadsWaitingForTheDbPool() {
+        ToolResult r = MetricsSnapshot.summarize("shop", Fixtures.metrics("connection-leak"), 0);
+
+        assertThat(r.verdict()).contains("db pool");
+        assertThat(r.lines()).anySatisfy(l -> assertThat(l).startsWith("DB pool (Hikari): 10 active of 10").contains("SUSPICIOUS"));
+    }
+
+    @Test
+    void memoryLeakShowsHighHeap() {
+        ToolResult r = MetricsSnapshot.summarize("shop", Fixtures.metrics("memory-leak"), 0);
+
+        assertThat(r.verdict()).contains("heap");
+    }
+
+    private static tools.jackson.databind.JsonNode m(String... statValue) {
+        StringBuilder sb = new StringBuilder("{\"measurements\":[");
+        for (int i = 0; i < statValue.length; i += 2) {
+            sb.append(i == 0 ? "" : ",").append("{\"statistic\":\"").append(statValue[i]).append("\",\"value\":")
+                    .append(statValue[i + 1]).append("}");
+        }
+        return Fixtures.json(sb.append("]}").toString());
+    }
+
+    @Test
+    void recentGcRateComesFromTwoSamples() {
+        Map<String, tools.jackson.databind.JsonNode> map = new java.util.HashMap<>();
+        map.put("jvm.gc.pause", m("COUNT", "1000", "TOTAL_TIME", "5.0", "MAX", "0.065"));
+        map.put("jvm.gc.pause#2", m("COUNT", "1109", "TOTAL_TIME", "5.4", "MAX", "0.065"));
+        map.put("jvm.gc.memory.allocated", m("COUNT", "0"));
+        map.put("jvm.gc.memory.allocated#2", m("COUNT", String.valueOf(2L * 1024 * 1024 * 1024)));
+        ToolResult r = MetricsSnapshot.summarize("shop", new MetricValues(map), 0);
+
+        assertThat(r.verdict()).contains("gc");
+        assertThat(r.lines()).anySatisfy(l -> assertThat(l)
+                .startsWith("GC (last 2 s): 54.50 pauses/s, 20% of wall time in pauses, allocating 1024 MiB/s"));
+    }
+
+    @Test
+    void aStuckKafkaConsumerIsVisibleThroughThePollGapEvenWhenLagLooksFine() {
+        Map<String, tools.jackson.databind.JsonNode> map = new java.util.HashMap<>();
+        map.put("kafka.consumer.fetch.manager.records.lag.max", Fixtures.json(
+                "{\"measurements\":[{\"statistic\":\"VALUE\",\"value\":\"NaN\"}],"
+                        + "\"availableTags\":[{\"tag\":\"topic\",\"values\":[\"orders\"]},{\"tag\":\"partition\",\"values\":[\"0\",\"1\"]}]}"));
+        map.put("kafka.consumer.fetch.manager.records.lag.max?topic:orders&partition:0", m("VALUE", "0"));
+        map.put("kafka.consumer.fetch.manager.records.lag.max?topic:orders&partition:1", m("VALUE", "12"));
+        map.put("kafka.consumer.last.poll.seconds.ago", m("VALUE", "20"));
+        ToolResult r = MetricsSnapshot.summarize("shop", new MetricValues(map), 0);
+
+        assertThat(r.lines()).anySatisfy(l -> assertThat(l).startsWith("Kafka consumer lag (max records): 12 on orders/1 -> ok"));
+        assertThat(r.lines()).anySatisfy(l -> assertThat(l).startsWith("Kafka consumer polling: last poll 20 s ago").contains("SUSPICIOUS"));
+        assertThat(r.verdict()).contains("kafka polling");
+    }
+
+    @Test
+    void phaseTwoReadsEachKafkaPartition() {
+        Map<String, tools.jackson.databind.JsonNode> map = Map.of("kafka.consumer.fetch.manager.records.lag.max", Fixtures.json(
+                "{\"measurements\":[],\"availableTags\":[{\"tag\":\"topic\",\"values\":[\"orders\"]},"
+                        + "{\"tag\":\"partition\",\"values\":[\"0\",\"1\"]}]}"));
+
+        assertThat(MetricsSnapshot.phaseTwo(new MetricValues(map))).extracting(MetricQuery::key).containsExactly(
+                "kafka.consumer.fetch.manager.records.lag.max?topic:orders&partition:0",
+                "kafka.consumer.fetch.manager.records.lag.max?topic:orders&partition:1");
+    }
 }

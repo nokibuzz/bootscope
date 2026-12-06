@@ -29,7 +29,7 @@ public final class ThreadDumpSummarizer {
         }
         for (Pool p : a.saturatedPools()) {
             {
-                r.line("Pool \"" + p.prefix() + "\": " + p.busy() + "/" + p.size() + " busy (SATURATED)"
+                r.line("Pool \"" + p.prefix() + "\": " + p.busy() + " of " + p.size() + " existing threads busy (SATURATED)"
                         + (p.dominantCount() > 0 ? ", " + p.dominantCount() + " in " + p.dominantSignature() : "")
                         + (p.mostlyWaitingOnOthers() ? " [waiting on other threads' results: likely a symptom]" : ""));
             }
@@ -47,7 +47,7 @@ public final class ThreadDumpSummarizer {
                 .map(p -> p.prefix() + " " + p.busy() + "/" + p.size())
                 .collect(Collectors.joining(", "));
         if (!others.isEmpty()) {
-            r.line("Other pools (busy/size): " + others);
+            r.line("Other pools (busy/existing threads, at the moment of the dump): " + others);
         }
         return r;
     }

@@ -1,0 +1,1 @@
+ALTER TABLE orders ADD COLUMN discount_cents BIGINT NOT NULL DEFAULT 0;

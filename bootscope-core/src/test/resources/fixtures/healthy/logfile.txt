@@ -1,0 +1,871 @@
+2026-12-06T23:24:20.273+01:00  INFO 13977 --- [faulty-shop] [main] i.g.n.faultyshop.FaultyShopApplication   : Starting FaultyShopApplication v0.1.0-SNAPSHOT using Java 21.0.12 with PID 13977 (/home/demo/faulty-shop
+2026-12-06T23:24:20.277+01:00  INFO 13977 --- [faulty-shop] [main] i.g.n.faultyshop.FaultyShopApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T23:24:21.718+01:00  INFO 13977 --- [faulty-shop] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-06T23:24:22.042+01:00  INFO 13977 --- [faulty-shop] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-06T23:24:22.042+01:00  INFO 13977 --- [faulty-shop] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-06T23:24:22.105+01:00  INFO 13977 --- [faulty-shop] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1762 ms
+2026-12-06T23:24:22.559+01:00  INFO 13977 --- [faulty-shop] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-06T23:24:22.806+01:00  INFO 13977 --- [faulty-shop] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@43a7203e
+2026-12-06T23:24:22.807+01:00  INFO 13977 --- [faulty-shop] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-06T23:24:22.828+01:00  INFO 13977 --- [faulty-shop] [main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/shop (PostgreSQL 18.7)
+2026-12-06T23:24:22.890+01:00  INFO 13977 --- [faulty-shop] [main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "public"."flyway_schema_history" does not exist yet
+2026-12-06T23:24:22.895+01:00  INFO 13977 --- [faulty-shop] [main] o.f.core.internal.command.DbValidate     : Successfully validated 3 migrations (execution time 00:00.019s)
+2026-12-06T23:24:22.916+01:00  INFO 13977 --- [faulty-shop] [main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "public"."flyway_schema_history" ...
+2026-12-06T23:24:22.991+01:00  INFO 13977 --- [faulty-shop] [main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": << Empty Schema >>
+2026-12-06T23:24:23.003+01:00  INFO 13977 --- [faulty-shop] [main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "1 - create orders"
+2026-12-06T23:24:23.055+01:00  INFO 13977 --- [faulty-shop] [main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "2 - seed products"
+2026-12-06T23:24:23.071+01:00  INFO 13977 --- [faulty-shop] [main] o.f.core.internal.command.DbMigrate      : Migrating schema "public" to version "3 - add order discount"
+2026-12-06T23:24:23.093+01:00  INFO 13977 --- [faulty-shop] [main] o.f.core.internal.command.DbMigrate      : Successfully applied 3 migrations to schema "public", now at version v3 (execution time 00:00.042s)
+2026-12-06T23:24:23.768+01:00  INFO 13977 --- [faulty-shop] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 12 endpoints beneath base path '/actuator'
+2026-12-06T23:24:23.904+01:00  INFO 13977 --- [faulty-shop] [main] o.a.kafka.common.config.AbstractConfig   : AdminClientConfig values: 
+	bootstrap.controllers = []
+	bootstrap.resolve.timeout.ms = 0
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	client.id = faulty-shop-admin-0
+	config.providers = []
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 60000
+	enable.metrics.push = false
+	metadata.cluster.check.enable = true
+	metadata.max.age.ms = 300000
+	metadata.recovery.rebootstrap.trigger.ms = 300000
+	metadata.recovery.strategy = rebootstrap
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.allow.unverified.audience = false
+	sasl.oauthbearer.allow.unverified.issuer = false
+	sasl.oauthbearer.assertion.algorithm = RS256
+	sasl.oauthbearer.assertion.claim.aud = null
+	sasl.oauthbearer.assertion.claim.exp.seconds = 300
+	sasl.oauthbearer.assertion.claim.iss = null
+	sasl.oauthbearer.assertion.claim.jti.include = false
+	sasl.oauthbearer.assertion.claim.nbf.seconds = 60
+	sasl.oauthbearer.assertion.claim.sub = null
+	sasl.oauthbearer.assertion.file = null
+	sasl.oauthbearer.assertion.private.key.file = null
+	sasl.oauthbearer.assertion.private.key.passphrase = null
+	sasl.oauthbearer.assertion.template.file = null
+	sasl.oauthbearer.client.credentials.client.id = null
+	sasl.oauthbearer.client.credentials.client.secret = null
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = []
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.jwt.retriever.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtRetriever
+	sasl.oauthbearer.jwt.validator.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtValidator
+	sasl.oauthbearer.scope = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = []
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+2026-12-06T23:24:23.991+01:00  INFO 13977 --- [faulty-shop] [main] o.a.k.c.utils.internals.AppInfoParser    : Kafka version: 4.4.0
+2026-12-06T23:24:23.991+01:00  INFO 13977 --- [faulty-shop] [main] o.a.k.c.utils.internals.AppInfoParser    : Kafka commitId: 1156b2752aaa28ea
+2026-12-06T23:24:23.991+01:00  INFO 13977 --- [faulty-shop] [main] o.a.k.c.utils.internals.AppInfoParser    : Kafka startTimeMs: 1796595863989
+2026-12-06T23:24:24.516+01:00  INFO 13977 --- [faulty-shop] [main] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-06T23:24:24.516+01:00  INFO 13977 --- [faulty-shop] [main] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-06T23:24:24.516+01:00  INFO 13977 --- [faulty-shop] [main] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-06T23:24:24.517+01:00  INFO 13977 --- [faulty-shop] [kafka-admin-client-thread | faulty-shop-admin-0] o.a.k.c.utils.internals.AppInfoParser    : App info kafka.admin.client for faulty-shop-admin-0 unregistered
+2026-12-06T23:24:24.524+01:00  INFO 13977 --- [faulty-shop] [kafka-admin-client-thread | faulty-shop-admin-0] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-06T23:24:24.524+01:00  INFO 13977 --- [faulty-shop] [kafka-admin-client-thread | faulty-shop-admin-0] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-06T23:24:24.525+01:00  INFO 13977 --- [faulty-shop] [kafka-admin-client-thread | faulty-shop-admin-0] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-06T23:24:24.544+01:00  INFO 13977 --- [faulty-shop] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-06T23:24:24.585+01:00  INFO 13977 --- [faulty-shop] [main] o.a.kafka.common.config.AbstractConfig   : ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.offset.reset = earliest
+	bootstrap.resolve.timeout.ms = 0
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-order-stats-1
+	client.rack = 
+	config.providers = []
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	enable.metrics.push = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = order-stats
+	group.instance.id = null
+	group.protocol = classic
+	group.remote.assignor = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.cluster.check.enable = true
+	metadata.max.age.ms = 300000
+	metadata.recovery.rebootstrap.trigger.ms = 300000
+	metadata.recovery.strategy = rebootstrap
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.allow.unverified.audience = false
+	sasl.oauthbearer.allow.unverified.issuer = false
+	sasl.oauthbearer.assertion.algorithm = RS256
+	sasl.oauthbearer.assertion.claim.aud = null
+	sasl.oauthbearer.assertion.claim.exp.seconds = 300
+	sasl.oauthbearer.assertion.claim.iss = null
+	sasl.oauthbearer.assertion.claim.jti.include = false
+	sasl.oauthbearer.assertion.claim.nbf.seconds = 60
+	sasl.oauthbearer.assertion.claim.sub = null
+	sasl.oauthbearer.assertion.file = null
+	sasl.oauthbearer.assertion.private.key.file = null
+	sasl.oauthbearer.assertion.private.key.passphrase = null
+	sasl.oauthbearer.assertion.template.file = null
+	sasl.oauthbearer.client.credentials.client.id = null
+	sasl.oauthbearer.client.credentials.client.secret = null
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = []
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.jwt.retriever.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtRetriever
+	sasl.oauthbearer.jwt.validator.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtValidator
+	sasl.oauthbearer.scope = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	share.acknowledgement.mode = implicit
+	share.acquire.mode = BATCH_OPTIMIZED
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = []
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+
+2026-12-06T23:24:24.635+01:00  INFO 13977 --- [faulty-shop] [main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-06T23:24:24.661+01:00  INFO 13977 --- [faulty-shop] [main] o.a.k.c.c.i.ClassicKafkaConsumer         : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] 
+****************************************************************
+* The consumer rebalance protocol (KIP-848) is production-ready!
+* Set the consumer configuration group.protocol=consumer to try it out.
+* See https://kafka.apache.org/documentation/#consumer_rebalance_protocol
+****************************************************************
+2026-12-06T23:24:24.695+01:00  INFO 13977 --- [faulty-shop] [main] o.a.k.c.utils.internals.AppInfoParser    : Kafka version: 4.4.0
+2026-12-06T23:24:24.696+01:00  INFO 13977 --- [faulty-shop] [main] o.a.k.c.utils.internals.AppInfoParser    : Kafka commitId: 1156b2752aaa28ea
+2026-12-06T23:24:24.696+01:00  INFO 13977 --- [faulty-shop] [main] o.a.k.c.utils.internals.AppInfoParser    : Kafka startTimeMs: 1796595864695
+2026-12-06T23:24:24.709+01:00  INFO 13977 --- [faulty-shop] [main] o.a.k.c.c.i.ClassicKafkaConsumer         : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Subscribed to topic(s): order-events
+2026-12-06T23:24:24.743+01:00  INFO 13977 --- [faulty-shop] [main] i.g.n.faultyshop.FaultyShopApplication   : Started FaultyShopApplication in 5.029 seconds (process running for 5.944)
+2026-12-06T23:24:24.751+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Cluster ID: 5L6g3nShT-eMCtK--X86sw
+2026-12-06T23:24:24.879+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Discovered group coordinator localhost:9092 (id: +1 rack: null isFenced: false)
+2026-12-06T23:24:24.883+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] (Re-)joining group
+2026-12-06T23:24:24.919+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Group coordinator localhost:9092 (id: +1 rack: null isFenced: false) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-12-06T23:24:24.920+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Requesting disconnect from last known coordinator localhost:9092 (id: +1 rack: null isFenced: false)
+2026-12-06T23:24:24.921+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-12-06T23:24:24.921+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Client requested disconnect from node +1
+2026-12-06T23:24:24.929+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Discovered group coordinator localhost:9092 (id: +1 rack: null isFenced: false)
+2026-12-06T23:24:24.930+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Group coordinator localhost:9092 (id: +1 rack: null isFenced: false) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-12-06T23:24:24.930+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Requesting disconnect from last known coordinator localhost:9092 (id: +1 rack: null isFenced: false)
+2026-12-06T23:24:24.988+01:00  INFO 13977 --- [faulty-shop] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-06T23:24:24.988+01:00  INFO 13977 --- [faulty-shop] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-06T23:24:24.990+01:00  INFO 13977 --- [faulty-shop] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-06T23:24:25.050+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Discovered group coordinator localhost:9092 (id: +1 rack: null isFenced: false)
+2026-12-06T23:24:25.052+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-12-06T23:24:25.052+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] (Re-)joining group
+2026-12-06T23:24:25.058+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Group coordinator localhost:9092 (id: +1 rack: null isFenced: false) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-12-06T23:24:25.059+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Requesting disconnect from last known coordinator localhost:9092 (id: +1 rack: null isFenced: false)
+2026-12-06T23:24:25.059+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-12-06T23:24:25.059+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Client requested disconnect from node +1
+2026-12-06T23:24:25.064+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Discovered group coordinator localhost:9092 (id: +1 rack: null isFenced: false)
+2026-12-06T23:24:25.064+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Group coordinator localhost:9092 (id: +1 rack: null isFenced: false) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-12-06T23:24:25.064+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Requesting disconnect from last known coordinator localhost:9092 (id: +1 rack: null isFenced: false)
+2026-12-06T23:24:25.155+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Discovered group coordinator localhost:9092 (id: +1 rack: null isFenced: false)
+2026-12-06T23:24:25.156+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-12-06T23:24:25.158+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] (Re-)joining group
+2026-12-06T23:24:25.167+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Group coordinator localhost:9092 (id: +1 rack: null isFenced: false) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-12-06T23:24:25.168+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Requesting disconnect from last known coordinator localhost:9092 (id: +1 rack: null isFenced: false)
+2026-12-06T23:24:25.169+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-12-06T23:24:25.169+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Client requested disconnect from node +1
+2026-12-06T23:24:25.173+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Discovered group coordinator localhost:9092 (id: +1 rack: null isFenced: false)
+2026-12-06T23:24:25.174+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Group coordinator localhost:9092 (id: +1 rack: null isFenced: false) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-12-06T23:24:25.174+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Requesting disconnect from last known coordinator localhost:9092 (id: +1 rack: null isFenced: false)
+2026-12-06T23:24:25.297+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Discovered group coordinator localhost:9092 (id: +1 rack: null isFenced: false)
+2026-12-06T23:24:25.298+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-12-06T23:24:25.299+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] (Re-)joining group
+2026-12-06T23:24:25.305+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Group coordinator localhost:9092 (id: +1 rack: null isFenced: false) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-12-06T23:24:25.306+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Requesting disconnect from last known coordinator localhost:9092 (id: +1 rack: null isFenced: false)
+2026-12-06T23:24:25.306+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-12-06T23:24:25.306+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Client requested disconnect from node +1
+2026-12-06T23:24:25.310+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Discovered group coordinator localhost:9092 (id: +1 rack: null isFenced: false)
+2026-12-06T23:24:25.310+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Group coordinator localhost:9092 (id: +1 rack: null isFenced: false) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-12-06T23:24:25.311+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Requesting disconnect from last known coordinator localhost:9092 (id: +1 rack: null isFenced: false)
+2026-12-06T23:24:25.419+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Discovered group coordinator localhost:9092 (id: +1 rack: null isFenced: false)
+2026-12-06T23:24:25.421+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-12-06T23:24:25.421+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] (Re-)joining group
+2026-12-06T23:24:25.434+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Group coordinator localhost:9092 (id: +1 rack: null isFenced: false) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-12-06T23:24:25.435+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Requesting disconnect from last known coordinator localhost:9092 (id: +1 rack: null isFenced: false)
+2026-12-06T23:24:25.435+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-12-06T23:24:25.435+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Client requested disconnect from node +1
+2026-12-06T23:24:25.439+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Discovered group coordinator localhost:9092 (id: +1 rack: null isFenced: false)
+2026-12-06T23:24:25.440+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Group coordinator localhost:9092 (id: +1 rack: null isFenced: false) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-12-06T23:24:25.440+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Requesting disconnect from last known coordinator localhost:9092 (id: +1 rack: null isFenced: false)
+2026-12-06T23:24:25.525+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Discovered group coordinator localhost:9092 (id: +1 rack: null isFenced: false)
+2026-12-06T23:24:25.526+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-12-06T23:24:25.527+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] (Re-)joining group
+2026-12-06T23:24:25.534+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Group coordinator localhost:9092 (id: +1 rack: null isFenced: false) is unavailable or invalid due to cause: error response NOT_COORDINATOR. isDisconnected: false. Rediscovery will be attempted.
+2026-12-06T23:24:25.534+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Requesting disconnect from last known coordinator localhost:9092 (id: +1 rack: null isFenced: false)
+2026-12-06T23:24:25.534+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] JoinGroup failed: This is not the correct coordinator. Marking coordinator unknown. Sent generation was Generation{generationId=-1, memberId='', protocol='null'}
+2026-12-06T23:24:25.535+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] org.apache.kafka.clients.NetworkClient   : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Client requested disconnect from node +1
+2026-12-06T23:24:25.537+01:00  INFO 13977 --- [faulty-shop] [http-nio-8080-exec-10] o.a.kafka.common.config.AbstractConfig   : ProducerConfig values: 
+	acks = -1
+	batch.size = 16384
+	bootstrap.resolve.timeout.ms = 0
+	bootstrap.servers = [localhost:9092]
+	buffer.memory = 33554432
+	buffer.memory.allocation.strategy = full
+	client.dns.lookup = use_all_dns_ips
+	client.id = faulty-shop-producer-1
+	client.rack = 
+	compression.gzip.level = -1
+	compression.lz4.level = 9
+	compression.type = none
+	compression.zstd.level = 3
+	config.providers = []
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = true
+	enable.metrics.push = true
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 5
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.cluster.check.enable = true
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metadata.recovery.rebootstrap.trigger.ms = 300000
+	metadata.recovery.strategy = rebootstrap
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.adaptive.partitioning.enable = true
+	partitioner.availability.timeout.ms = 0
+	partitioner.class = null
+	partitioner.ignore.keys = false
+	partitioner.rack.aware = false
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.allow.unverified.audience = false
+	sasl.oauthbearer.allow.unverified.issuer = false
+	sasl.oauthbearer.assertion.algorithm = RS256
+	sasl.oauthbearer.assertion.claim.aud = null
+	sasl.oauthbearer.assertion.claim.exp.seconds = 300
+	sasl.oauthbearer.assertion.claim.iss = null
+	sasl.oauthbearer.assertion.claim.jti.include = false
+	sasl.oauthbearer.assertion.claim.nbf.seconds = 60
+	sasl.oauthbearer.assertion.claim.sub = null
+	sasl.oauthbearer.assertion.file = null
+	sasl.oauthbearer.assertion.private.key.file = null
+	sasl.oauthbearer.assertion.private.key.passphrase = null
+	sasl.oauthbearer.assertion.template.file = null
+	sasl.oauthbearer.client.credentials.client.id = null
+	sasl.oauthbearer.client.credentials.client.secret = null
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = []
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.jwt.retriever.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtRetriever
+	sasl.oauthbearer.jwt.validator.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtValidator
+	sasl.oauthbearer.scope = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = []
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transaction.two.phase.commit.enable = false
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.StringSerializer
+
+2026-12-06T23:24:25.538+01:00  INFO 13977 --- [faulty-shop] [http-nio-8080-exec-10] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-06T23:24:25.539+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Discovered group coordinator localhost:9092 (id: +1 rack: null isFenced: false)
+2026-12-06T23:24:25.539+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Group coordinator localhost:9092 (id: +1 rack: null isFenced: false) is unavailable or invalid due to cause: coordinator unavailable. isDisconnected: false. Rediscovery will be attempted.
+2026-12-06T23:24:25.539+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Requesting disconnect from last known coordinator localhost:9092 (id: +1 rack: null isFenced: false)
+2026-12-06T23:24:25.554+01:00  INFO 13977 --- [faulty-shop] [http-nio-8080-exec-10] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=faulty-shop-producer-1] Instantiated an idempotent producer.
+2026-12-06T23:24:25.571+01:00  INFO 13977 --- [faulty-shop] [http-nio-8080-exec-10] o.a.k.c.utils.internals.AppInfoParser    : Kafka version: 4.4.0
+2026-12-06T23:24:25.571+01:00  INFO 13977 --- [faulty-shop] [http-nio-8080-exec-10] o.a.k.c.utils.internals.AppInfoParser    : Kafka commitId: 1156b2752aaa28ea
+2026-12-06T23:24:25.571+01:00  INFO 13977 --- [faulty-shop] [http-nio-8080-exec-10] o.a.k.c.utils.internals.AppInfoParser    : Kafka startTimeMs: 1796595865571
+2026-12-06T23:24:25.584+01:00  INFO 13977 --- [faulty-shop] [kafka-producer-network-thread | faulty-shop-producer-1] org.apache.kafka.clients.Metadata        : [Producer clientId=faulty-shop-producer-1] Cluster ID: 5L6g3nShT-eMCtK--X86sw
+2026-12-06T23:24:25.644+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Discovered group coordinator localhost:9092 (id: +1 rack: null isFenced: false)
+2026-12-06T23:24:25.645+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Request joining group due to: rebalance failed due to 'This is not the correct coordinator.' (NotCoordinatorException)
+2026-12-06T23:24:25.645+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] (Re-)joining group
+2026-12-06T23:24:25.652+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Request joining group due to: need to re-join with the given member-id: consumer-order-stats-1-8f7e9adf-6669-417d-b872-878bb9401eca
+2026-12-06T23:24:25.653+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] (Re-)joining group
+2026-12-06T23:24:25.673+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Successfully joined group with generation Generation{generationId=1, memberId='consumer-order-stats-1-8f7e9adf-6669-417d-b872-878bb9401eca', protocol='range'}
+2026-12-06T23:24:25.680+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Finished assignment for group at generation 1: {consumer-order-stats-1-8f7e9adf-6669-417d-b872-878bb9401eca=Assignment(partitions=[order-events-0, order-events-1, order-events-2])}
+2026-12-06T23:24:25.689+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Successfully synced group in generation Generation{generationId=1, memberId='consumer-order-stats-1-8f7e9adf-6669-417d-b872-878bb9401eca', protocol='range'}
+2026-12-06T23:24:25.689+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Notifying assignor about the new Assignment(partitions=[order-events-0, order-events-1, order-events-2])
+2026-12-06T23:24:25.691+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] k.c.c.i.ConsumerRebalanceListenerInvoker : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Adding newly assigned partitions: [order-events-0, order-events-1, order-events-2]
+2026-12-06T23:24:25.696+01:00  INFO 13977 --- [faulty-shop] [kafka-producer-network-thread | faulty-shop-producer-1] o.a.k.c.p.internals.TransactionManager   : [Producer clientId=faulty-shop-producer-1] ProducerId set to 0 with epoch 0
+2026-12-06T23:24:25.706+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Found no committed offset for partition order-events-2
+2026-12-06T23:24:25.706+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Found no committed offset for partition order-events-1
+2026-12-06T23:24:25.706+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Found no committed offset for partition order-events-0
+2026-12-06T23:24:25.749+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Resetting offset for partition order-events-2 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null isFenced: false)], epoch=0}}.
+2026-12-06T23:24:25.751+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Resetting offset for partition order-events-1 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null isFenced: false)], epoch=0}}.
+2026-12-06T23:24:25.751+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.SubscriptionState    : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Resetting offset for partition order-events-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[localhost:9092 (id: 1 rack: null isFenced: false)], epoch=0}}.
+2026-12-06T23:24:25.752+01:00  INFO 13977 --- [faulty-shop] [order-stats-0-C-1] o.s.k.l.KafkaMessageListenerContainer    : order-stats: partitions assigned: [order-events-0, order-events-1, order-events-2]
+2026-12-06T23:24:29.747+01:00  INFO 13977 --- [faulty-shop] [scheduling-1] i.g.n.faultyshop.jobs.BackgroundJobs     : Order stats: 125 orders counted
+2026-12-06T23:24:39.027+01:00  INFO 13977 --- [faulty-shop] [http-nio-8080-exec-3] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/shop (PostgreSQL 18.7)
+2026-12-06T23:24:39.228+01:00  WARN 13977 --- [faulty-shop] [http-nio-8080-exec-5] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpMediaTypeNotAcceptableException: No acceptable representation]
+2026-12-06T23:24:59.745+01:00  INFO 13977 --- [faulty-shop] [scheduling-1] i.g.n.faultyshop.jobs.BackgroundJobs     : Order stats: 392 orders counted
+2026-12-06T23:25:00.002+01:00  INFO 13977 --- [faulty-shop] [scheduling-1] i.g.n.faultyshop.jobs.BackgroundJobs     : Purged abandoned carts
+2026-12-06T23:25:29.745+01:00  INFO 13977 --- [faulty-shop] [scheduling-1] i.g.n.faultyshop.jobs.BackgroundJobs     : Order stats: 392 orders counted
+2026-12-06T23:25:55.483+01:00  INFO 17115 --- [faulty-shop] [main] i.g.n.faultyshop.FaultyShopApplication   : Starting FaultyShopApplication v0.1.0-SNAPSHOT using Java 21.0.12 with PID 17115 (/home/demo/faulty-shop
+2026-12-06T23:25:55.486+01:00  INFO 17115 --- [faulty-shop] [main] i.g.n.faultyshop.FaultyShopApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-06T23:25:56.922+01:00  INFO 17115 --- [faulty-shop] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-06T23:25:57.226+01:00  INFO 17115 --- [faulty-shop] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-06T23:25:57.227+01:00  INFO 17115 --- [faulty-shop] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-06T23:25:57.272+01:00  INFO 17115 --- [faulty-shop] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1740 ms
+2026-12-06T23:25:57.686+01:00  INFO 17115 --- [faulty-shop] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-06T23:25:57.891+01:00  INFO 17115 --- [faulty-shop] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@5d08976a
+2026-12-06T23:25:57.892+01:00  INFO 17115 --- [faulty-shop] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-06T23:25:57.916+01:00  INFO 17115 --- [faulty-shop] [main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/shop (PostgreSQL 18.7)
+2026-12-06T23:25:58.001+01:00  INFO 17115 --- [faulty-shop] [main] o.f.core.internal.command.DbValidate     : Successfully validated 3 migrations (execution time 00:00.034s)
+2026-12-06T23:25:58.065+01:00  INFO 17115 --- [faulty-shop] [main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 3
+2026-12-06T23:25:58.069+01:00  INFO 17115 --- [faulty-shop] [main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-12-06T23:25:58.693+01:00  INFO 17115 --- [faulty-shop] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 12 endpoints beneath base path '/actuator'
+2026-12-06T23:25:58.800+01:00  INFO 17115 --- [faulty-shop] [main] o.a.kafka.common.config.AbstractConfig   : AdminClientConfig values: 
+	bootstrap.controllers = []
+	bootstrap.resolve.timeout.ms = 0
+	bootstrap.servers = [localhost:9092]
+	client.dns.lookup = use_all_dns_ips
+	client.id = faulty-shop-admin-0
+	config.providers = []
+	connections.max.idle.ms = 300000
+	default.api.timeout.ms = 60000
+	enable.metrics.push = false
+	metadata.cluster.check.enable = true
+	metadata.max.age.ms = 300000
+	metadata.recovery.rebootstrap.trigger.ms = 300000
+	metadata.recovery.strategy = rebootstrap
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.allow.unverified.audience = false
+	sasl.oauthbearer.allow.unverified.issuer = false
+	sasl.oauthbearer.assertion.algorithm = RS256
+	sasl.oauthbearer.assertion.claim.aud = null
+	sasl.oauthbearer.assertion.claim.exp.seconds = 300
+	sasl.oauthbearer.assertion.claim.iss = null
+	sasl.oauthbearer.assertion.claim.jti.include = false
+	sasl.oauthbearer.assertion.claim.nbf.seconds = 60
+	sasl.oauthbearer.assertion.claim.sub = null
+	sasl.oauthbearer.assertion.file = null
+	sasl.oauthbearer.assertion.private.key.file = null
+	sasl.oauthbearer.assertion.private.key.passphrase = null
+	sasl.oauthbearer.assertion.template.file = null
+	sasl.oauthbearer.client.credentials.client.id = null
+	sasl.oauthbearer.client.credentials.client.secret = null
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = []
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.jwt.retriever.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtRetriever
+	sasl.oauthbearer.jwt.validator.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtValidator
+	sasl.oauthbearer.scope = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = []
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+
+2026-12-06T23:25:58.871+01:00  INFO 17115 --- [faulty-shop] [main] o.a.k.c.utils.internals.AppInfoParser    : Kafka version: 4.4.0
+2026-12-06T23:25:58.872+01:00  INFO 17115 --- [faulty-shop] [main] o.a.k.c.utils.internals.AppInfoParser    : Kafka commitId: 1156b2752aaa28ea
+2026-12-06T23:25:58.872+01:00  INFO 17115 --- [faulty-shop] [main] o.a.k.c.utils.internals.AppInfoParser    : Kafka startTimeMs: 1796595958866
+2026-12-06T23:25:59.190+01:00  INFO 17115 --- [faulty-shop] [main] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-06T23:25:59.190+01:00  INFO 17115 --- [faulty-shop] [main] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-06T23:25:59.190+01:00  INFO 17115 --- [faulty-shop] [main] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-06T23:25:59.191+01:00  INFO 17115 --- [faulty-shop] [kafka-admin-client-thread | faulty-shop-admin-0] o.a.k.c.utils.internals.AppInfoParser    : App info kafka.admin.client for faulty-shop-admin-0 unregistered
+2026-12-06T23:25:59.199+01:00  INFO 17115 --- [faulty-shop] [kafka-admin-client-thread | faulty-shop-admin-0] o.apache.kafka.common.metrics.Metrics    : Metrics scheduler closed
+2026-12-06T23:25:59.200+01:00  INFO 17115 --- [faulty-shop] [kafka-admin-client-thread | faulty-shop-admin-0] o.apache.kafka.common.metrics.Metrics    : Closing reporter org.apache.kafka.common.metrics.JmxReporter
+2026-12-06T23:25:59.200+01:00  INFO 17115 --- [faulty-shop] [kafka-admin-client-thread | faulty-shop-admin-0] o.apache.kafka.common.metrics.Metrics    : Metrics reporters closed
+2026-12-06T23:25:59.213+01:00  INFO 17115 --- [faulty-shop] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-06T23:25:59.236+01:00  INFO 17115 --- [faulty-shop] [main] o.a.kafka.common.config.AbstractConfig   : ConsumerConfig values: 
+	allow.auto.create.topics = true
+	auto.commit.interval.ms = 5000
+	auto.offset.reset = earliest
+	bootstrap.resolve.timeout.ms = 0
+	bootstrap.servers = [localhost:9092]
+	check.crcs = true
+	client.dns.lookup = use_all_dns_ips
+	client.id = consumer-order-stats-1
+	client.rack = 
+	config.providers = []
+	connections.max.idle.ms = 540000
+	default.api.timeout.ms = 60000
+	enable.auto.commit = false
+	enable.metrics.push = true
+	exclude.internal.topics = true
+	fetch.max.bytes = 52428800
+	fetch.max.wait.ms = 500
+	fetch.min.bytes = 1
+	group.id = order-stats
+	group.instance.id = null
+	group.protocol = classic
+	group.remote.assignor = null
+	heartbeat.interval.ms = 3000
+	interceptor.classes = []
+	internal.throw.on.fetch.stable.offset.unsupported = false
+	isolation.level = read_uncommitted
+	key.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+	max.partition.fetch.bytes = 1048576
+	max.poll.interval.ms = 300000
+	max.poll.records = 500
+	metadata.cluster.check.enable = true
+	metadata.max.age.ms = 300000
+	metadata.recovery.rebootstrap.trigger.ms = 300000
+	metadata.recovery.strategy = rebootstrap
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partition.assignment.strategy = [class org.apache.kafka.clients.consumer.RangeAssignor, class org.apache.kafka.clients.consumer.CooperativeStickyAssignor]
+	receive.buffer.bytes = 65536
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.allow.unverified.audience = false
+	sasl.oauthbearer.allow.unverified.issuer = false
+	sasl.oauthbearer.assertion.algorithm = RS256
+	sasl.oauthbearer.assertion.claim.aud = null
+	sasl.oauthbearer.assertion.claim.exp.seconds = 300
+	sasl.oauthbearer.assertion.claim.iss = null
+	sasl.oauthbearer.assertion.claim.jti.include = false
+	sasl.oauthbearer.assertion.claim.nbf.seconds = 60
+	sasl.oauthbearer.assertion.claim.sub = null
+	sasl.oauthbearer.assertion.file = null
+	sasl.oauthbearer.assertion.private.key.file = null
+	sasl.oauthbearer.assertion.private.key.passphrase = null
+	sasl.oauthbearer.assertion.template.file = null
+	sasl.oauthbearer.client.credentials.client.id = null
+	sasl.oauthbearer.client.credentials.client.secret = null
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = []
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.jwt.retriever.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtRetriever
+	sasl.oauthbearer.jwt.validator.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtValidator
+	sasl.oauthbearer.scope = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	share.acknowledgement.mode = implicit
+	share.acquire.mode = BATCH_OPTIMIZED
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = []
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class org.apache.kafka.common.serialization.StringDeserializer
+
+2026-12-06T23:25:59.265+01:00  INFO 17115 --- [faulty-shop] [main] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-06T23:25:59.287+01:00  INFO 17115 --- [faulty-shop] [main] o.a.k.c.c.i.ClassicKafkaConsumer         : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] 
+****************************************************************
+* The consumer rebalance protocol (KIP-848) is production-ready!
+* Set the consumer configuration group.protocol=consumer to try it out.
+* See https://kafka.apache.org/documentation/#consumer_rebalance_protocol
+****************************************************************
+2026-12-06T23:25:59.309+01:00  INFO 17115 --- [faulty-shop] [main] o.a.k.c.utils.internals.AppInfoParser    : Kafka version: 4.4.0
+2026-12-06T23:25:59.309+01:00  INFO 17115 --- [faulty-shop] [main] o.a.k.c.utils.internals.AppInfoParser    : Kafka commitId: 1156b2752aaa28ea
+2026-12-06T23:25:59.310+01:00  INFO 17115 --- [faulty-shop] [main] o.a.k.c.utils.internals.AppInfoParser    : Kafka startTimeMs: 1796595959309
+2026-12-06T23:25:59.319+01:00  INFO 17115 --- [faulty-shop] [main] o.a.k.c.c.i.ClassicKafkaConsumer         : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Subscribed to topic(s): order-events
+2026-12-06T23:25:59.342+01:00  INFO 17115 --- [faulty-shop] [main] i.g.n.faultyshop.FaultyShopApplication   : Started FaultyShopApplication in 4.253 seconds (process running for 4.685)
+2026-12-06T23:25:59.344+01:00  INFO 17115 --- [faulty-shop] [order-stats-0-C-1] org.apache.kafka.clients.Metadata        : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Cluster ID: 5L6g3nShT-eMCtK--X86sw
+2026-12-06T23:25:59.348+01:00  INFO 17115 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Discovered group coordinator localhost:9092 (id: +1 rack: null isFenced: false)
+2026-12-06T23:25:59.349+01:00  INFO 17115 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] (Re-)joining group
+2026-12-06T23:25:59.366+01:00  INFO 17115 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] Request joining group due to: need to re-join with the given member-id: consumer-order-stats-1-d0dbbda6-195d-4835-bca0-1a5613efe07e
+2026-12-06T23:25:59.367+01:00  INFO 17115 --- [faulty-shop] [order-stats-0-C-1] o.a.k.c.c.internals.ConsumerCoordinator  : [Consumer clientId=consumer-order-stats-1, groupId=order-stats] (Re-)joining group
+2026-12-06T23:25:59.835+01:00  INFO 17115 --- [faulty-shop] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-06T23:25:59.835+01:00  INFO 17115 --- [faulty-shop] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-06T23:25:59.837+01:00  INFO 17115 --- [faulty-shop] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-06T23:26:00.064+01:00  INFO 17115 --- [faulty-shop] [http-nio-8080-exec-7] o.a.kafka.common.config.AbstractConfig   : ProducerConfig values: 
+	acks = -1
+	batch.size = 16384
+	bootstrap.resolve.timeout.ms = 0
+	bootstrap.servers = [localhost:9092]
+	buffer.memory = 33554432
+	buffer.memory.allocation.strategy = full
+	client.dns.lookup = use_all_dns_ips
+	client.id = faulty-shop-producer-1
+	client.rack = 
+	compression.gzip.level = -1
+	compression.lz4.level = 9
+	compression.type = none
+	compression.zstd.level = 3
+	config.providers = []
+	connections.max.idle.ms = 540000
+	delivery.timeout.ms = 120000
+	enable.idempotence = true
+	enable.metrics.push = true
+	interceptor.classes = []
+	key.serializer = class org.apache.kafka.common.serialization.StringSerializer
+	linger.ms = 5
+	max.block.ms = 60000
+	max.in.flight.requests.per.connection = 5
+	max.request.size = 1048576
+	metadata.cluster.check.enable = true
+	metadata.max.age.ms = 300000
+	metadata.max.idle.ms = 300000
+	metadata.recovery.rebootstrap.trigger.ms = 300000
+	metadata.recovery.strategy = rebootstrap
+	metric.reporters = [org.apache.kafka.common.metrics.JmxReporter]
+	metrics.num.samples = 2
+	metrics.recording.level = INFO
+	metrics.sample.window.ms = 30000
+	partitioner.adaptive.partitioning.enable = true
+	partitioner.availability.timeout.ms = 0
+	partitioner.class = null
+	partitioner.ignore.keys = false
+	partitioner.rack.aware = false
+	receive.buffer.bytes = 32768
+	reconnect.backoff.max.ms = 1000
+	reconnect.backoff.ms = 50
+	request.timeout.ms = 30000
+	retries = 2147483647
+	retry.backoff.max.ms = 1000
+	retry.backoff.ms = 100
+	sasl.client.callback.handler.class = null
+	sasl.jaas.config = null
+	sasl.kerberos.kinit.cmd = /usr/bin/kinit
+	sasl.kerberos.min.time.before.relogin = 60000
+	sasl.kerberos.service.name = null
+	sasl.kerberos.ticket.renew.jitter = 0.05
+	sasl.kerberos.ticket.renew.window.factor = 0.8
+	sasl.login.callback.handler.class = null
+	sasl.login.class = null
+	sasl.login.connect.timeout.ms = null
+	sasl.login.read.timeout.ms = null
+	sasl.login.refresh.buffer.seconds = 300
+	sasl.login.refresh.min.period.seconds = 60
+	sasl.login.refresh.window.factor = 0.8
+	sasl.login.refresh.window.jitter = 0.05
+	sasl.login.retry.backoff.max.ms = 10000
+	sasl.login.retry.backoff.ms = 100
+	sasl.mechanism = GSSAPI
+	sasl.oauthbearer.allow.unverified.audience = false
+	sasl.oauthbearer.allow.unverified.issuer = false
+	sasl.oauthbearer.assertion.algorithm = RS256
+	sasl.oauthbearer.assertion.claim.aud = null
+	sasl.oauthbearer.assertion.claim.exp.seconds = 300
+	sasl.oauthbearer.assertion.claim.iss = null
+	sasl.oauthbearer.assertion.claim.jti.include = false
+	sasl.oauthbearer.assertion.claim.nbf.seconds = 60
+	sasl.oauthbearer.assertion.claim.sub = null
+	sasl.oauthbearer.assertion.file = null
+	sasl.oauthbearer.assertion.private.key.file = null
+	sasl.oauthbearer.assertion.private.key.passphrase = null
+	sasl.oauthbearer.assertion.template.file = null
+	sasl.oauthbearer.client.credentials.client.id = null
+	sasl.oauthbearer.client.credentials.client.secret = null
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = []
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.jwt.retriever.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtRetriever
+	sasl.oauthbearer.jwt.validator.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtValidator
+	sasl.oauthbearer.scope = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = []
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	transaction.timeout.ms = 60000
+	transaction.two.phase.commit.enable = false
+	transactional.id = null
+	value.serializer = class org.apache.kafka.common.serialization.StringSerializer
+
+2026-12-06T23:26:00.065+01:00  INFO 17115 --- [faulty-shop] [http-nio-8080-exec-7] o.a.k.c.t.i.KafkaMetricsCollector        : initializing Kafka metrics collector
+2026-12-06T23:26:00.072+01:00  INFO 17115 --- [faulty-shop] [http-nio-8080-exec-7] o.a.k.clients.producer.KafkaProducer     : [Producer clientId=faulty-shop-producer-1] Instantiated an idempotent producer.
+2026-12-06T23:26:00.083+01:00  INFO 17115 --- [faulty-shop] [http-nio-8080-exec-7] o.a.k.c.utils.internals.AppInfoParser    : Kafka version: 4.4.0
+2026-12-06T23:26:00.083+01:00  INFO 17115 --- [faulty-shop] [http-nio-8080-exec-7] o.a.k.c.utils.internals.AppInfoParser    : Kafka commitId: 1156b2752aaa28ea
+2026-12-06T23:26:00.083+01:00  INFO 17115 --- [faulty-shop] [http-nio-8080-exec-7] o.a.k.c.utils.internals.AppInfoParser    : Kafka startTimeMs: 1796595960083
+2026-12-06T23:26:00.090+01:00  INFO 17115 --- [faulty-shop] [kafka-producer-network-thread | faulty-shop-producer-1] org.apache.kafka.clients.Metadata        : [Producer clientId=faulty-shop-producer-1] Cluster ID: 5L6g3nShT-eMCtK--X86sw
+2026-12-06T23:26:00.091+01:00  INFO 17115 --- [faulty-shop] [kafka-producer-network-thread | faulty-shop-producer-1] o.a.k.c.p.internals.TransactionManager   : [Producer clientId=faulty-shop-producer-1] ProducerId set to 1 with epoch 0
+2026-12-06T23:26:04.350+01:00  INFO 17115 --- [faulty-shop] [scheduling-1] i.g.n.faultyshop.jobs.BackgroundJobs     : Order stats: 392 orders counted
+2026-12-06T23:26:06.111+01:00  INFO 17115 --- [faulty-shop] [http-nio-8080-exec-9] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://localhost:5432/shop (PostgreSQL 18.7)

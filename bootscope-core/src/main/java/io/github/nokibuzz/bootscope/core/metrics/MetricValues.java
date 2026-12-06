@@ -20,7 +20,11 @@ public final class MetricValues {
     }
 
     public OptionalDouble stat(MetricQuery q, String statistic) {
-        JsonNode node = byKey.get(q.key());
+        return statByKey(q.key(), statistic);
+    }
+
+    private OptionalDouble statByKey(String key, String statistic) {
+        JsonNode node = byKey.get(key);
         if (node == null) {
             return OptionalDouble.empty();
         }
@@ -31,6 +35,11 @@ public final class MetricValues {
             }
         }
         return OptionalDouble.empty();
+    }
+
+    /** The same statistic from the second sample (see MetricsSnapshot.RATE_SAMPLES). */
+    public OptionalDouble stat2(MetricQuery q, String statistic) {
+        return statByKey(MetricsSnapshot.secondSampleKey(q), statistic);
     }
 
     public OptionalDouble value(MetricQuery q) {

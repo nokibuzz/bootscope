@@ -176,7 +176,12 @@ public final class ThreadDumpAnalyzer {
                     || (m.equals("take") && c.endsWith("DelayedWorkQueue"))
                     || (m.equals("run") && c.endsWith("NioEndpoint$Poller"))
                     || (m.equals("serverSocketAccept") && c.endsWith("NioEndpoint"))
-                    || (m.equals("accept") && c.contains("ServerSocketChannelImpl"))) {
+                    || (m.equals("accept") && c.contains("ServerSocketChannelImpl"))
+                    // Waiting for the next item of a queue: the idle state of workers and cleaner threads.
+                    || (m.equals("remove") && c.equals("java.lang.ref.ReferenceQueue"))
+                    || ((m.equals("take") || m.equals("poll")) && c.startsWith("java.util.concurrent.")
+                        && (c.endsWith("BlockingQueue") || c.endsWith("SynchronousQueue") || c.endsWith("TransferQueue")
+                            || c.endsWith("DelayQueue") || c.endsWith("BlockingDeque")))) {
                 return true;
             }
         }

@@ -1,0 +1,1 @@
+{"availableTags":[{"tag":"name","values":["http-nio-8080"]}],"baseUnit":"threads","measurements":[{"statistic":"VALUE","value":11.0}],"name":"tomcat.threads.busy"}

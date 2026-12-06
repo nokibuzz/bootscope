@@ -1,0 +1,1 @@
+{"availableTags":[],"baseUnit":"threads","description":"The peak live thread count since the Java virtual machine started or peak was reset","measurements":[{"statistic":"VALUE","value":40.0}],"name":"jvm.threads.peak"}

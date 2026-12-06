@@ -1,0 +1,1 @@
+{"availableTags":[{"tag":"id","values":["G1 Survivor Space","G1 Old Gen","G1 Eden Space"]}],"baseUnit":"bytes","description":"The amount of used memory","measurements":[{"statistic":"VALUE","value":3.8316176E7}],"name":"jvm.memory.used"}

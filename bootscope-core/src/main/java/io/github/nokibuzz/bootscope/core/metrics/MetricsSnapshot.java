@@ -35,6 +35,22 @@ public final class MetricsSnapshot {
     static final MetricQuery HIKARI_PENDING = MetricQuery.of("hikaricp.connections.pending");
     static final MetricQuery KAFKA_LAG = MetricQuery.of("kafka.consumer.fetch.manager.records.lag.max");
     static final MetricQuery EXECUTOR_ACTIVE = MetricQuery.of("executor.active");
+    static final MetricQuery GC_ALLOCATED = MetricQuery.of("jvm.gc.memory.allocated");
+    static final MetricQuery KAFKA_LAST_POLL = MetricQuery.of("kafka.consumer.last.poll.seconds.ago");
+    static final MetricQuery KAFKA_POLL_GAP = MetricQuery.of("kafka.consumer.time.between.poll.max");
+    /** Spring Kafka polls at least every 5 s (pollTimeout) when healthy. Three times that is not normal. */
+    static final double KAFKA_POLL_GAP_WARN_SECONDS = 15;
+    public static final MetricQuery GC_ALLOCATED_QUERY = GC_ALLOCATED;
+
+    /** Read twice, {@link #SAMPLE_SECONDS} apart, to get recent rates instead of averages since start. */
+    public static final List<MetricQuery> RATE_SAMPLES = List.of(GC_PAUSE, GC_ALLOCATED);
+    public static final int SAMPLE_SECONDS = 2;
+    /** Keys for the second sample: the same query with a marker, so both samples fit in one map. */
+    public static String secondSampleKey(MetricQuery q) {
+        return q.key() + "#2";
+    }
+    static final int MAX_PARTITIONS = 30;
+    static final double GC_PAUSES_PER_SECOND_WARN = 10;
 
     /**
      * Read first and one at a time: Bootscope's own parallel requests would otherwise show up as busy
@@ -44,7 +60,8 @@ public final class MetricsSnapshot {
 
     public static final List<MetricQuery> PHASE_ONE = List.of(
             HEAP_USED, HEAP_MAX, GC_PAUSE, GC_OVERHEAD, UPTIME, CPU, THREADS_LIVE, THREADS_PEAK,
-            THREADS_BLOCKED, THREADS_WAITING, HTTP, HTTP_5XX, HIKARI_ACTIVE, HIKARI_MAX, HIKARI_PENDING, KAFKA_LAG, EXECUTOR_ACTIVE);
+            THREADS_BLOCKED, THREADS_WAITING, HTTP, HTTP_5XX, HIKARI_ACTIVE, HIKARI_MAX, HIKARI_PENDING, KAFKA_LAG, KAFKA_LAST_POLL, KAFKA_POLL_GAP,
+            EXECUTOR_ACTIVE);
 
     static final double HEAP_WARN = 0.85;
     static final double GC_WARN = 0.10;
@@ -58,6 +75,24 @@ public final class MetricsSnapshot {
     /** Phase 2: per-executor queries, built from the {@code name} tag of {@code executor.active}. */
     public static List<MetricQuery> phaseTwo(MetricValues phaseOne) {
         List<MetricQuery> out = new ArrayList<>();
+        // Kafka poll gaps are per consumer client. A sum over clients means nothing, so read each one.
+        for (MetricQuery q : List.of(KAFKA_LAST_POLL, KAFKA_POLL_GAP)) {
+            for (String client : phaseOne.tagValues(q, "client.id")) {
+                if (out.size() < MAX_PARTITIONS) {
+                    out.add(MetricQuery.of(q.name(), "client.id:" + client));
+                }
+            }
+        }
+        // Kafka: the untagged lag gauge is NaN when partitions disagree. Read each topic/partition.
+        if (phaseOne.has(KAFKA_LAG)) {
+            for (String topic : phaseOne.tagValues(KAFKA_LAG, "topic")) {
+                for (String partition : phaseOne.tagValues(KAFKA_LAG, "partition")) {
+                    if (out.size() < MAX_PARTITIONS) {
+                        out.add(MetricQuery.of(KAFKA_LAG.name(), "topic:" + topic, "partition:" + partition));
+                    }
+                }
+            }
+        }
         for (String name : phaseOne.tagValues(EXECUTOR_ACTIVE, "name")) {
             out.add(MetricQuery.of("executor.active", "name:" + name));
             out.add(MetricQuery.of("executor.pool.max", "name:" + name));
@@ -92,7 +127,24 @@ public final class MetricsSnapshot {
         OptionalDouble gcMax = v.stat(GC_PAUSE, "MAX");
         OptionalDouble overhead = v.value(GC_OVERHEAD);
         OptionalDouble uptime = v.value(UPTIME);
-        if (gcCount.isPresent() || overhead.isPresent()) {
+        OptionalDouble gcCount2 = v.stat2(GC_PAUSE, "COUNT");
+        OptionalDouble gcTotal2 = v.stat2(GC_PAUSE, "TOTAL_TIME");
+        OptionalDouble alloc = v.stat(GC_ALLOCATED, "COUNT");
+        OptionalDouble alloc2 = v.stat2(GC_ALLOCATED, "COUNT");
+        if (gcCount.isPresent() && gcCount2.isPresent() && gcTotal.isPresent() && gcTotal2.isPresent()) {
+            double pausesPerSecond = (gcCount2.getAsDouble() - gcCount.getAsDouble()) / SAMPLE_SECONDS;
+            double recentShare = (gcTotal2.getAsDouble() - gcTotal.getAsDouble()) / SAMPLE_SECONDS;
+            StringBuilder line = new StringBuilder("GC (last ").append(SAMPLE_SECONDS).append(" s): ")
+                    .append(Text.num(Math.round(pausesPerSecond * 10) / 10.0)).append(" pauses/s, ")
+                    .append(Text.pct(recentShare)).append(" of wall time in pauses");
+            if (alloc.isPresent() && alloc2.isPresent()) {
+                line.append(", allocating ").append(Text.mib((alloc2.getAsDouble() - alloc.getAsDouble()) / SAMPLE_SECONDS)).append("/s");
+            }
+            gcMax.ifPresent(m -> line.append(", recent max pause ").append(Text.millis(m)));
+            boolean warn = recentShare >= GC_WARN / 2 || pausesPerSecond >= GC_PAUSES_PER_SECOND_WARN;
+            line.append(note(warn, "GC is running very often; check allocation churn or a heap that is too small", suspicious, "gc"));
+            lines.add(line.toString());
+        } else if (gcCount.isPresent() || overhead.isPresent()) {
             StringBuilder line = new StringBuilder("GC:");
             Double share = null;
             if (overhead.isPresent()) {
@@ -159,7 +211,7 @@ public final class MetricsSnapshot {
             if (busy.isPresent()) {
                 String b = "Tomcat threads busy " + Text.num(busy.getAsDouble());
                 if (tMax.isPresent() && tMax.getAsDouble() > 0) {
-                    b += "/" + Text.num(tMax.getAsDouble());
+                    b += " of max " + Text.num(tMax.getAsDouble());
                     warn = busy.getAsDouble() / tMax.getAsDouble() >= 0.9;
                 }
                 parts.add(b);
@@ -206,10 +258,50 @@ public final class MetricsSnapshot {
         }
 
         // Kafka
-        v.value(KAFKA_LAG).ifPresentOrElse(
-                lag -> lines.add("Kafka consumer lag (max records): " + Text.num(lag)
-                        + note(lag >= KAFKA_LAG_WARN, "lag above " + Text.num(KAFKA_LAG_WARN), suspicious, "kafka lag")),
-                () -> missing.add("kafka consumer metrics"));
+        OptionalDouble lag = v.value(KAFKA_LAG);
+        String worstPartition = null;
+        double worst = Double.NEGATIVE_INFINITY;
+        for (String topic : v.tagValues(KAFKA_LAG, "topic")) {
+            for (String partition : v.tagValues(KAFKA_LAG, "partition")) {
+                OptionalDouble p = v.value(MetricQuery.of(KAFKA_LAG.name(), "topic:" + topic, "partition:" + partition));
+                if (p.isPresent() && p.getAsDouble() > worst) {
+                    worst = p.getAsDouble();
+                    worstPartition = Text.inline(topic, 60) + "/" + Text.inline(partition, 10);
+                }
+            }
+        }
+        if (worstPartition != null) {
+            lag = OptionalDouble.of(worst);
+        }
+        if (lag.isPresent()) {
+            lines.add("Kafka consumer lag (max records): " + Text.num(lag.getAsDouble())
+                    + (worstPartition == null ? "" : " on " + worstPartition)
+                    + note(lag.getAsDouble() >= KAFKA_LAG_WARN, "lag above " + Text.num(KAFKA_LAG_WARN), suspicious, "kafka lag"));
+        } else if (v.has(KAFKA_LAG)) {
+            lines.add("Kafka consumer lag: the metric exists but has no current value (no recent fetch). Check again, "
+                    + "or use metric kafka.consumer.fetch.manager.records.consumed.rate");
+        } else {
+            missing.add("kafka consumer metrics");
+        }
+
+        // A consumer stuck in processing does not poll, so its lag metric goes stale. The poll gap shows it.
+        double lastPoll = maxOverTag(v, KAFKA_LAST_POLL, "client.id", false);
+        double pollGapMs = maxOverTag(v, KAFKA_POLL_GAP, "client.id", true);
+        if (!Double.isNaN(lastPoll) || !Double.isNaN(pollGapMs)) {
+            StringBuilder line = new StringBuilder("Kafka consumer polling:");
+            if (!Double.isNaN(lastPoll)) {
+                line.append(" last poll ").append(Text.num(lastPoll)).append(" s ago");
+            }
+            if (!Double.isNaN(pollGapMs)) {
+                line.append(Double.isNaN(lastPoll) ? " " : ", ").append("longest gap between polls ")
+                        .append(Text.num(Math.round(pollGapMs / 100) / 10.0)).append(" s");
+            }
+            boolean warn = (!Double.isNaN(lastPoll) && lastPoll >= KAFKA_POLL_GAP_WARN_SECONDS)
+                    || (!Double.isNaN(pollGapMs) && pollGapMs / 1000 >= KAFKA_POLL_GAP_WARN_SECONDS);
+            line.append(note(warn, "the consumer spends a long time processing between polls, so lag metrics can be stale",
+                    suspicious, "kafka polling"));
+            lines.add(line.toString());
+        }
 
         if (!missing.isEmpty()) {
             lines.add("Not exposed by this app: " + String.join(", ", missing));
@@ -219,6 +311,25 @@ public final class MetricsSnapshot {
                 ? "No vital sign looks suspicious."
                 : "Suspicious: " + String.join(", ", suspicious) + ".";
         return ToolResult.of("metrics_snapshot", target, verdict).sourceBytes(sourceBytes).lines(lines);
+    }
+
+    /** Max of a metric over the values of one tag, or the untagged value. NaN when nothing is known. */
+    private static double maxOverTag(MetricValues v, MetricQuery q, String tag, boolean useMaxStat) {
+        double best = Double.NaN;
+        for (String value : v.tagValues(q, tag)) {
+            MetricQuery tagged = MetricQuery.of(q.name(), tag + ":" + value);
+            OptionalDouble x = useMaxStat && v.stat(tagged, "MAX").isPresent() ? v.stat(tagged, "MAX") : v.value(tagged);
+            if (x.isPresent() && (Double.isNaN(best) || x.getAsDouble() > best)) {
+                best = x.getAsDouble();
+            }
+        }
+        if (Double.isNaN(best)) {
+            OptionalDouble x = v.value(q);
+            if (x.isPresent()) {
+                best = x.getAsDouble();
+            }
+        }
+        return best;
     }
 
     private static String note(boolean warn, String reason, List<String> suspicious, String label) {

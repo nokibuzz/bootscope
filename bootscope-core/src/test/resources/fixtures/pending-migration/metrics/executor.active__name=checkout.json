@@ -1,0 +1,1 @@
+{"availableTags":[],"baseUnit":"threads","description":"The approximate number of threads that are actively executing tasks","measurements":[{"statistic":"VALUE","value":1.0}],"name":"executor.active"}
