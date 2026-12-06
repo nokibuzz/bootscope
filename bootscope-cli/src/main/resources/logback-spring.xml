@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  stdio transport: stdout carries the MCP protocol, so Bootscope never logs to the console.
+  Logs go to ${LOG_FILE} (logging.file.name), by default ~/.bootscope/bootscope.log.
+-->
+<configuration>
+  <include resource="org/springframework/boot/logging/logback/defaults.xml"/>
+  <property name="LOG_FILE" value="${LOG_FILE:-${user.home}/.bootscope/bootscope.log}"/>
+  <include resource="org/springframework/boot/logging/logback/file-appender.xml"/>
+  <root level="WARN">
+    <appender-ref ref="FILE"/>
+  </root>
+</configuration>

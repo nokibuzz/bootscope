@@ -1,0 +1,12 @@
+# Maven build output only (not the Java package io.github.nokibuzz.bootscope.core.target)
+/target/
+/*/target/
+/demo/*/target/
+*.class
+*.log
+.idea/
+*.iml
+.vscode/
+.DS_Store
+.env
+.env.*

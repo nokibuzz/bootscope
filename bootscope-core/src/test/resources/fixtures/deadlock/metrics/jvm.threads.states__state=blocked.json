@@ -1,0 +1,1 @@
+{"availableTags":[],"baseUnit":"threads","description":"The current number of threads","measurements":[{"statistic":"VALUE","value":7.0}],"name":"jvm.threads.states"}

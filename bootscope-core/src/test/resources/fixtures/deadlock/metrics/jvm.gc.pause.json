@@ -1,0 +1,1 @@
+{"availableTags":[{"tag":"cause","values":["G1 Evacuation Pause"]},{"tag":"action","values":["end of minor GC"]},{"tag":"gc","values":["G1 Young Generation"]}],"baseUnit":"seconds","description":"Time spent in GC pause","measurements":[{"statistic":"COUNT","value":1.0},{"statistic":"TOTAL_TIME","value":0.005},{"statistic":"MAX","value":0.005}],"name":"jvm.gc.pause"}

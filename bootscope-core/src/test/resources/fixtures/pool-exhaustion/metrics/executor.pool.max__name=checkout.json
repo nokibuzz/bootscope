@@ -1,0 +1,1 @@
+{"availableTags":[],"baseUnit":"threads","description":"The maximum allowed number of threads in the pool","measurements":[{"statistic":"VALUE","value":8.0}],"name":"executor.pool.max"}
