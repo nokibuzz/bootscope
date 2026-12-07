@@ -140,7 +140,7 @@ What each version fixed:
 - **Regular-expression grading.** The rubric reads only the "Suspected cause" part. In the first eval,
   two reviewers, the author and Claude Opus 5.5, read every run that the rubric did not grade CORRECT.
   Both agreed on every override. In the later versions, the only such run is the same "never applied"
-  case, and it got the same override.
+  case. Both reviewers read it again and gave it the same override.
 
 ## Next eval
 
