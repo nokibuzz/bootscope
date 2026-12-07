@@ -28,7 +28,7 @@ import tools.jackson.dataformat.yaml.YAMLMapper;
 public final class ConfigLoader {
 
     static final Set<String> AUTH_KEYS = Set.of("type", "token-env", "username-env", "password-env", "header", "value-env");
-    static final Set<String> KNOWN_TOOLS = Set.of("list_targets", "health", "metrics_snapshot", "metric",
+    static final Set<String> KNOWN_TOOLS = Set.of("triage", "list_targets", "health", "metrics_snapshot", "metric",
             "thread_dump_summary", "recent_errors", "config_property", "loggers", "migrations", "http_mappings",
             "scheduled_tasks", "app_info");
 

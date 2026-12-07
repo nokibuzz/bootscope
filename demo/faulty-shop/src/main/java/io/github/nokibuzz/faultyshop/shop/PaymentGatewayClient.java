@@ -24,8 +24,31 @@ public class PaymentGatewayClient {
         if (down.get()) {
             throw new ConnectException("Connection refused: payments.internal:8443");
         }
-        Thread.sleep(hang.get() ? 60_000 : 20);
+        if (hang.get()) {
+            awaitResponse(60_000);
+        } else {
+            Thread.sleep(20);
+        }
         return "auth-" + orderId;
+    }
+
+    /**
+     * A socket read without a timeout does not react to Thread.interrupt(), so Future.cancel(true) in
+     * the caller does not free the worker. Thread.sleep alone would end on the interrupt and hide the fault.
+     */
+    private static void awaitResponse(long millis) {
+        long end = System.nanoTime() + millis * 1_000_000;
+        boolean interrupted = false;
+        while (System.nanoTime() < end) {
+            try {
+                Thread.sleep(Math.max(1, (end - System.nanoTime()) / 1_000_000));
+            } catch (InterruptedException e) {
+                interrupted = true;
+            }
+        }
+        if (interrupted) {
+            Thread.currentThread().interrupt();
+        }
     }
 
     public void setHang(boolean on) {

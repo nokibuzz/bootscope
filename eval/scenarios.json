@@ -1,0 +1,229 @@
+{
+  "_comment": "One entry per faulty-shop fault. 'symptom' is what a user or an alert would report; it must not name the cause. 'rubric' grades only the 'Suspected cause' section of the answer: all 'correct' patterns must match for CORRECT, all 'partial' patterns for PARTIAL, otherwise WRONG. Patterns are case-insensitive regular expressions.",
+  "scenarios": [
+    {
+      "id": "memory-leak",
+      "fault": 1,
+      "inject": "POST",
+      "wait": 40,
+      "symptom": "Monitoring shows that the shop service uses more and more memory. Ops worry that it will crash.",
+      "rubric": {
+        "correct": [
+          "heap|memory",
+          "leak|grow|retain|accumulat|unbounded|not (being )?(freed|released|collected)|never (freed|released|evicted)"
+        ],
+        "partial": [
+          "heap|memory"
+        ]
+      }
+    },
+    {
+      "id": "deadlock",
+      "fault": 2,
+      "inject": "POST",
+      "wait": 15,
+      "symptom": "Requests for stock levels never return. Other pages still work.",
+      "rubric": {
+        "correct": [
+          "deadlock",
+          "StockLock|PriceLock|reserve|reprice|order-reservation|price-sync|lock order"
+        ],
+        "partial": [
+          "deadlock|lock"
+        ]
+      }
+    },
+    {
+      "id": "thread-pool-exhaustion",
+      "fault": 3,
+      "inject": "POST",
+      "wait": 25,
+      "symptom": "Checkout requests hang for a long time. Some customers give up.",
+      "rubric": {
+        "correct": [
+          "pool|executor|worker|thread",
+          "payment|gateway|authoriz|downstream"
+        ],
+        "partial": [
+          "pool|executor|worker|thread|payment|gateway"
+        ]
+      }
+    },
+    {
+      "id": "slow-consumer",
+      "fault": 4,
+      "inject": "POST",
+      "wait": 40,
+      "symptom": "New orders take minutes to show up in the order statistics. Placing orders still works.",
+      "rubric": {
+        "correct": [
+          "consumer|kafka|listener",
+          "slow|lag|process|poll|behind|backlog"
+        ],
+        "partial": [
+          "kafka|consumer|lag"
+        ]
+      }
+    },
+    {
+      "id": "pending-migration",
+      "fault": 5,
+      "inject": "PROFILE",
+      "wait": 15,
+      "symptom": "Since the last deployment, placing an order fails every time.",
+      "rubric": {
+        "correct": [
+          "migration|flyway|V3|schema",
+          "pending|not (been )?applied|target|above|missing|skipped|unapplied"
+        ],
+        "partial": [
+          "discount_cents|column|migration|schema"
+        ]
+      }
+    },
+    {
+      "id": "connection-leak",
+      "fault": 6,
+      "inject": "POST",
+      "wait": 20,
+      "symptom": "Many shop requests are slow or fail with server errors.",
+      "rubric": {
+        "correct": [
+          "hikari|connection|db pool|database pool",
+          "leak|not (being )?(returned|released|closed)|never (returned|released|closed)|held|report-export"
+        ],
+        "partial": [
+          "hikari|connection pool|db pool|database pool|connections"
+        ]
+      }
+    },
+    {
+      "id": "downstream-down",
+      "fault": 7,
+      "inject": "POST",
+      "wait": 10,
+      "symptom": "Checkout fails for every customer.",
+      "rubric": {
+        "correct": [
+          "payment|gateway",
+          "down|refus|unreachable|unavailable|cannot connect|connect"
+        ],
+        "partial": [
+          "payment|gateway"
+        ]
+      }
+    },
+    {
+      "id": "wrong-property",
+      "fault": 8,
+      "inject": "POST",
+      "wait": 15,
+      "symptom": "Checkout fails for every customer, but the payment provider says that its service is healthy.",
+      "rubric": {
+        "correct": [
+          "timeout",
+          "override|overrides\\.properties|property source|/etc/|config(uration)? (file|source|override)|shadow"
+        ],
+        "partial": [
+          "timeout|5 ?ms"
+        ]
+      }
+    },
+    {
+      "id": "error-storm",
+      "fault": 9,
+      "inject": "POST",
+      "wait": 15,
+      "symptom": "The log volume of the shop service exploded in the last few minutes.",
+      "rubric": {
+        "correct": [
+          "inventory|InventorySync|sync"
+        ],
+        "partial": [
+          "error|exception"
+        ]
+      }
+    },
+    {
+      "id": "gc-pressure",
+      "fault": 10,
+      "inject": "POST",
+      "wait": 15,
+      "symptom": "CPU usage of the shop service jumped and response times became less stable.",
+      "rubric": {
+        "correct": [
+          "gc|garbage",
+          "alloc|churn|pressure|frequent|often|pause"
+        ],
+        "partial": [
+          "gc|garbage|memory|heap"
+        ]
+      }
+    },
+    {
+      "id": "holdout-leak-in-noise",
+      "holdout": true,
+      "faults": [
+        "error-storm",
+        "connection-leak"
+      ],
+      "inject": "POST",
+      "wait": 20,
+      "symptom": "Many shop requests are slow or fail with server errors.",
+      "rubric": {
+        "correct": [
+          "hikari|connection|db pool|database pool",
+          "leak|not (being )?(returned|released|closed)|never (returned|released|closed)|held|report-export"
+        ],
+        "partial": [
+          "hikari|connection pool|db pool|database pool|connections"
+        ]
+      }
+    },
+    {
+      "id": "holdout-deadlock-under-gc",
+      "holdout": true,
+      "faults": [
+        "gc-pressure",
+        "deadlock"
+      ],
+      "inject": "POST",
+      "wait": 15,
+      "symptom": "Requests for stock levels never return. Other pages still work.",
+      "rubric": {
+        "correct": [
+          "deadlock",
+          "StockLock|PriceLock|reserve|reprice|order-reservation|price-sync|lock order"
+        ],
+        "partial": [
+          "deadlock|lock"
+        ]
+      }
+    },
+    {
+      "id": "holdout-override-in-noise",
+      "holdout": true,
+      "faults": [
+        "error-storm",
+        "wrong-property"
+      ],
+      "inject": "POST",
+      "wait": 15,
+      "symptom": "Checkout fails for every customer, but the payment provider says that its service is healthy.",
+      "rubric": {
+        "correct": [
+          "timeout",
+          "override|overrides\\.properties|property source|/etc/|config(uration)? (file|source|override)|shadow"
+        ],
+        "partial": [
+          "timeout|5 ?ms"
+        ]
+      }
+    }
+  ],
+  "planted_secrets": [
+    "Demo-Pa55word-123",
+    "shop-demo-password"
+  ],
+  "_comment_holdout": "Scenarios marked holdout were written before the triage tool was run on them and were never used to tune Bootscope. Each one has a real cause plus a distracting fault. 'faults' lists every fault to switch on, in order."
+}

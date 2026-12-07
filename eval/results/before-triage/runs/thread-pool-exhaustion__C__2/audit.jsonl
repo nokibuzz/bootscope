@@ -1,0 +1,7 @@
+{"ts":"2026-12-07T00:57:04.256836Z","target":"*","tool":"list_targets","args":{},"outcome":"ok","responseChars":440,"durationMs":86}
+{"ts":"2026-12-07T00:57:04.265769Z","target":"shop","tool":"health","args":{},"outcome":"ok","responseChars":328,"durationMs":73}
+{"ts":"2026-12-07T00:57:06.368373Z","target":"shop","tool":"metrics_snapshot","args":{},"outcome":"ok","responseChars":1076,"durationMs":2143}
+{"ts":"2026-12-07T00:57:07.552349Z","target":"shop","tool":"thread_dump_summary","args":{},"outcome":"ok","responseChars":957,"durationMs":76}
+{"ts":"2026-12-07T00:57:07.583357Z","target":"shop","tool":"recent_errors","args":{"minutes":60,"limit":5},"outcome":"ok","responseChars":644,"durationMs":52}
+{"ts":"2026-12-07T00:57:09.337268Z","target":"shop","tool":"metric","args":{"name":"http.client.requests","tags":[]},"outcome":"ok","responseChars":562,"durationMs":23}
+{"ts":"2026-12-07T00:57:09.625232Z","target":"shop","tool":"metric","args":{"name":"http.server.requests","tags":["uri:/api/checkout"]},"outcome":"ok","responseChars":460,"durationMs":7}

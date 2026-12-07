@@ -1,0 +1,10 @@
+{
+  "scenario": "thread-pool-exhaustion",
+  "arm": "A",
+  "run": 2,
+  "model": "claude-sonnet-5-5",
+  "prompt": "You are investigating an incident in a Spring Boot service called \"shop\".\n\nReported symptom: Checkout requests hang for a long time. Some customers give up.\n\nThe service's Spring Boot Actuator is at http://localhost:8080/actuator. Use curl to inspect it.\n\nYou do not have the source code. Find the most likely root cause. Do not guess beyond the evidence.\nReport in this format:\n\n**Suspected cause:** one or two sentences.\n**Evidence:** tool or command, and the value it showed.\n**Confidence:** high, medium or low, and why.\n**Next check:** what a human should check next.\n",
+  "wall_seconds": 37.5,
+  "exit_code": 0,
+  "stderr_tail": ""
+}

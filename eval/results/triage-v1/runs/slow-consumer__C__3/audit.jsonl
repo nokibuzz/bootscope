@@ -1,0 +1,2 @@
+{"ts":"2026-12-07T13:13:03.973804Z","target":"shop","tool":"triage","args":{},"outcome":"ok","responseChars":1297,"durationMs":2235}
+{"ts":"2026-12-07T13:13:06.502135Z","target":"shop","tool":"metric","args":{"name":"kafka.consumer.fetch.manager.records.lag.max","tags":[]},"outcome":"ok","responseChars":699,"durationMs":6}

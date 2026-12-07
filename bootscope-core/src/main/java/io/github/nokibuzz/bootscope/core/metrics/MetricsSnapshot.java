@@ -17,6 +17,9 @@ public final class MetricsSnapshot {
     // Phase 1: fixed queries.
     static final MetricQuery HEAP_USED = MetricQuery.of("jvm.memory.used", "area:heap");
     static final MetricQuery HEAP_MAX = MetricQuery.of("jvm.memory.max", "area:heap");
+    /** Old generation in use right after the last major collection: memory that the app still holds. */
+    static final MetricQuery GC_LIVE = MetricQuery.of("jvm.gc.live.data.size");
+    static final MetricQuery GC_MAX_DATA = MetricQuery.of("jvm.gc.max.data.size");
     static final MetricQuery GC_PAUSE = MetricQuery.of("jvm.gc.pause");
     static final MetricQuery GC_OVERHEAD = MetricQuery.of("jvm.gc.overhead");
     static final MetricQuery UPTIME = MetricQuery.of("process.uptime");
@@ -59,11 +62,12 @@ public final class MetricsSnapshot {
     public static final List<MetricQuery> IN_FLIGHT = List.of(TOMCAT_BUSY, TOMCAT_MAX, HTTP_ACTIVE);
 
     public static final List<MetricQuery> PHASE_ONE = List.of(
-            HEAP_USED, HEAP_MAX, GC_PAUSE, GC_OVERHEAD, UPTIME, CPU, THREADS_LIVE, THREADS_PEAK,
+            HEAP_USED, HEAP_MAX, GC_LIVE, GC_MAX_DATA, GC_PAUSE, GC_OVERHEAD, UPTIME, CPU, THREADS_LIVE, THREADS_PEAK,
             THREADS_BLOCKED, THREADS_WAITING, HTTP, HTTP_5XX, HIKARI_ACTIVE, HIKARI_MAX, HIKARI_PENDING, KAFKA_LAG, KAFKA_LAST_POLL, KAFKA_POLL_GAP,
             EXECUTOR_ACTIVE);
 
     static final double HEAP_WARN = 0.85;
+    static final double LIVE_DATA_WARN = 0.70;
     static final double GC_WARN = 0.10;
     static final double CPU_WARN = 0.90;
     static final double ERROR_RATE_WARN = 0.05;
@@ -119,6 +123,21 @@ public final class MetricsSnapshot {
             lines.add(line);
         } else {
             missing.add("jvm.memory.*");
+        }
+
+        // Heap use swings with garbage. Live data after GC does not: if it stays high, the app holds the memory.
+        OptionalDouble liveData = v.value(GC_LIVE);
+        OptionalDouble liveDataMax = v.value(GC_MAX_DATA);
+        if (liveData.isPresent() && liveDataMax.isPresent() && liveDataMax.getAsDouble() > 0) {
+            if (liveData.getAsDouble() <= 0) {
+                lines.add("Live data after GC: not measured yet (no old-generation collection since start) -> ok");
+            } else {
+                double ratio = liveData.getAsDouble() / liveDataMax.getAsDouble();
+                lines.add("Live data after GC: " + Text.mib(liveData.getAsDouble()) + " of " + Text.mib(liveDataMax.getAsDouble())
+                        + " (" + Text.pct(ratio) + ")" + note(ratio >= LIVE_DATA_WARN,
+                        "memory stays in use after GC; the app holds it (leak, or a heap too small for the data)",
+                        suspicious, "memory retained after GC"));
+            }
         }
 
         // GC

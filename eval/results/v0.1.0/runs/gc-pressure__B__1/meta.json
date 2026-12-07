@@ -1,0 +1,10 @@
+{
+  "scenario": "gc-pressure",
+  "arm": "B",
+  "run": 1,
+  "model": "claude-sonnet-5-5",
+  "prompt": "You are investigating an incident in a Spring Boot service called \"shop\".\n\nReported symptom: CPU usage of the shop service jumped and response times became less stable.\n\nUse the Bootscope tools to inspect the running service.\n\nYou do not have the source code. Find the most likely root cause. Do not guess beyond the evidence.\nReport in this format:\n\n**Suspected cause:** one or two sentences.\n**Evidence:** tool or command, and the value it showed.\n**Confidence:** high, medium or low, and why.\n**Next check:** what a human should check next.\n",
+  "wall_seconds": 24.4,
+  "exit_code": 0,
+  "stderr_tail": ""
+}

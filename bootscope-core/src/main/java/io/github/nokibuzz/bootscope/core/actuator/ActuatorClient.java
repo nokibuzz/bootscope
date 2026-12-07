@@ -40,6 +40,9 @@ public class ActuatorClient {
 
     public ActuatorClient(Duration connectTimeout, Duration requestTimeout, Function<String, String> env) {
         this.http = HttpClient.newBuilder()
+                // HTTP/1.1 on purpose. With the default (HTTP/2), the JDK client sends an h2c upgrade on plain
+                // http, and some servers never answer it: every request then hits the timeout.
+                .version(HttpClient.Version.HTTP_1_1)
                 .connectTimeout(connectTimeout)
                 .followRedirects(HttpClient.Redirect.NEVER)
                 .build();

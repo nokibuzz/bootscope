@@ -1,0 +1,4 @@
+{"ts":"2026-12-07T01:23:27.114651Z","target":"*","tool":"list_targets","args":{},"outcome":"ok","responseChars":440,"durationMs":61}
+{"ts":"2026-12-07T01:23:27.119479Z","target":"shop","tool":"health","args":{},"outcome":"ok","responseChars":328,"durationMs":64}
+{"ts":"2026-12-07T01:23:27.373555Z","target":"shop","tool":"thread_dump_summary","args":{},"outcome":"ok","responseChars":1535,"durationMs":121}
+{"ts":"2026-12-07T01:23:29.362194Z","target":"shop","tool":"metrics_snapshot","args":{},"outcome":"ok","responseChars":1034,"durationMs":2111}

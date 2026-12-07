@@ -71,6 +71,10 @@ public final class ToolResult {
         return List.copyOf(lines);
     }
 
+    public int sourceBytes() {
+        return sourceBytes;
+    }
+
     public List<String> references() {
         return List.copyOf(references);
     }

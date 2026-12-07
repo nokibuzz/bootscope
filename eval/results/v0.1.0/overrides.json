@@ -1,0 +1,3 @@
+{
+  "pending-migration__A__2": {"grade": "CORRECT", "reason": "Says Flyway V3 'was never applied'. The rubric matched 'not applied' but not 'never applied'. Same finding as the CORRECT runs."}
+}

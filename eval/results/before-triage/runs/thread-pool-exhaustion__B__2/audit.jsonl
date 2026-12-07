@@ -1,0 +1,6 @@
+{"ts":"2026-12-07T00:56:03.512864Z","target":"*","tool":"list_targets","args":{},"outcome":"ok","responseChars":440,"durationMs":69}
+{"ts":"2026-12-07T00:56:03.614981Z","target":"shop","tool":"health","args":{},"outcome":"ok","responseChars":328,"durationMs":10}
+{"ts":"2026-12-07T00:56:03.974183Z","target":"shop","tool":"thread_dump_summary","args":{},"outcome":"ok","responseChars":958,"durationMs":154}
+{"ts":"2026-12-07T00:56:05.943180Z","target":"shop","tool":"metrics_snapshot","args":{},"outcome":"ok","responseChars":1006,"durationMs":2157}
+{"ts":"2026-12-07T00:56:06.858Z","target":"shop","tool":"recent_errors","args":{"minutes":60,"limit":5},"outcome":"ok","responseChars":644,"durationMs":39}
+{"ts":"2026-12-07T00:56:07.150646Z","target":"shop","tool":"metric","args":{"name":"http.server.requests","tags":["uri:/api/checkout"]},"outcome":"ok","responseChars":460,"durationMs":5}

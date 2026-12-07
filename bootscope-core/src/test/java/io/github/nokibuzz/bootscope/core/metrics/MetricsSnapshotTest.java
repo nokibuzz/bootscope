@@ -84,6 +84,31 @@ class MetricsSnapshotTest {
     }
 
     @Test
+    void memoryThatStaysAfterGcIsFlaggedEvenWhenHeapUseLooksFine() {
+        Map<String, tools.jackson.databind.JsonNode> map = new java.util.HashMap<>();
+        map.put("jvm.memory.used?area:heap", m("VALUE", String.valueOf(300L * 1024 * 1024)));
+        map.put("jvm.memory.max?area:heap", m("VALUE", String.valueOf(400L * 1024 * 1024)));
+        map.put("jvm.gc.live.data.size", m("VALUE", String.valueOf(320L * 1024 * 1024)));
+        map.put("jvm.gc.max.data.size", m("VALUE", String.valueOf(400L * 1024 * 1024)));
+        ToolResult r = MetricsSnapshot.summarize("shop", new MetricValues(map), 0);
+
+        assertThat(r.verdict()).contains("memory retained after GC").doesNotContain("heap,");
+        assertThat(r.lines()).anySatisfy(l -> assertThat(l)
+                .startsWith("Live data after GC: 320 MiB of 400 MiB (80%) -> SUSPICIOUS"));
+    }
+
+    @Test
+    void noOldGenerationCollectionYetIsNotALeak() {
+        Map<String, tools.jackson.databind.JsonNode> map = new java.util.HashMap<>();
+        map.put("jvm.gc.live.data.size", m("VALUE", "0"));
+        map.put("jvm.gc.max.data.size", m("VALUE", String.valueOf(400L * 1024 * 1024)));
+        ToolResult r = MetricsSnapshot.summarize("shop", new MetricValues(map), 0);
+
+        assertThat(r.lines()).anySatisfy(l -> assertThat(l).startsWith("Live data after GC: not measured yet"));
+        assertThat(r.verdict()).doesNotContain("memory retained");
+    }
+
+    @Test
     void recentGcRateComesFromTwoSamples() {
         Map<String, tools.jackson.databind.JsonNode> map = new java.util.HashMap<>();
         map.put("jvm.gc.pause", m("COUNT", "1000", "TOTAL_TIME", "5.0", "MAX", "0.065"));

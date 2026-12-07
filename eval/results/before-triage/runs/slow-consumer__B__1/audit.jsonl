@@ -1,0 +1,7 @@
+{"ts":"2026-12-07T00:28:54.475303Z","target":"*","tool":"list_targets","args":{},"outcome":"ok","responseChars":440,"durationMs":99}
+{"ts":"2026-12-07T00:28:54.540566Z","target":"shop","tool":"health","args":{},"outcome":"ok","responseChars":328,"durationMs":12}
+{"ts":"2026-12-07T00:28:56.703861Z","target":"shop","tool":"metrics_snapshot","args":{},"outcome":"ok","responseChars":1114,"durationMs":2138}
+{"ts":"2026-12-07T00:28:57.788702Z","target":"shop","tool":"thread_dump_summary","args":{},"outcome":"ok","responseChars":639,"durationMs":51}
+{"ts":"2026-12-07T00:28:57.842375Z","target":"shop","tool":"recent_errors","args":{"minutes":60,"limit":5},"outcome":"ok","responseChars":269,"durationMs":32}
+{"ts":"2026-12-07T00:28:59.370166Z","target":"shop","tool":"metric","args":{"name":"kafka.consumer.records.lag.max","tags":[]},"outcome":"ok","responseChars":694,"durationMs":44}
+{"ts":"2026-12-07T00:28:59.550017Z","target":"shop","tool":"metric","args":{"name":"kafka.consumer.last.poll.seconds.ago","tags":[]},"outcome":"ok","responseChars":500,"durationMs":9}

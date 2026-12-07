@@ -24,9 +24,20 @@ public class BootscopeTools {
         this.service = service;
     }
 
+    @McpTool(name = "triage",
+            description = "Start every diagnosis with this tool. In one call, it reads health, vital signs, threads, "
+                    + "recent errors, database migrations and config overrides, and ranks the findings cause before symptom. "
+                    + "It also lists what looks normal and what it could not check. "
+                    + "Use the other tools only to confirm a finding or to get more detail.",
+            annotations = @McpAnnotations(title = "Triage", readOnlyHint = true, destructiveHint = false,
+                    idempotentHint = false, openWorldHint = false))
+    public String triage(@McpToolParam(description = TARGET, required = false) String target) {
+        return service.triage(target);
+    }
+
     @McpTool(name = "list_targets",
             description = "Show the Spring Boot apps that Bootscope can read. For each app, show if it is reachable "
-                    + "and which Actuator endpoints it exposes. Use this tool first when you do not know the target name.",
+                    + "and which Actuator endpoints it exposes. You need this tool only when several targets exist.",
             annotations = @McpAnnotations(title = "List targets", readOnlyHint = true, destructiveHint = false,
                     idempotentHint = true, openWorldHint = false))
     public String listTargets() {
@@ -35,7 +46,7 @@ public class BootscopeTools {
 
     @McpTool(name = "health",
             description = "Show the health status of the app. List each component that is not UP, with its details. "
-                    + "Bootscope masks secret values. Use this tool as the first step of a diagnosis.",
+                    + "Bootscope masks secret values.",
             annotations = @McpAnnotations(title = "Health", readOnlyHint = true, destructiveHint = false,
                     idempotentHint = true, openWorldHint = false))
     public String health(@McpToolParam(description = TARGET, required = false) String target) {

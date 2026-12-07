@@ -1,0 +1,10 @@
+{
+  "catalogs": {},
+  "aliases": {
+    "bootscope": {
+      "script-ref": "https://github.com/nokibuzz/bootscope/releases/latest/download/bootscope.jar",
+      "description": "Read-only MCP server that lets an AI agent diagnose a running Spring Boot application through Actuator.",
+      "java": "21+"
+    }
+  }
+}

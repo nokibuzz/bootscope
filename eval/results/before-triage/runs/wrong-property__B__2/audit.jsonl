@@ -1,0 +1,8 @@
+{"ts":"2026-12-07T01:11:03.189141Z","target":"*","tool":"list_targets","args":{},"outcome":"ok","responseChars":440,"durationMs":108}
+{"ts":"2026-12-07T01:11:03.251469Z","target":"shop","tool":"health","args":{},"outcome":"ok","responseChars":328,"durationMs":19}
+{"ts":"2026-12-07T01:11:03.642636Z","target":"shop","tool":"recent_errors","args":{"minutes":60,"limit":5},"outcome":"ok","responseChars":642,"durationMs":215}
+{"ts":"2026-12-07T01:11:05.530664Z","target":"shop","tool":"metrics_snapshot","args":{},"outcome":"ok","responseChars":1007,"durationMs":2136}
+{"ts":"2026-12-07T01:11:07.089509Z","target":"shop","tool":"config_property","args":{"name":"payment.timeout"},"outcome":"ok","responseChars":387,"durationMs":26}
+{"ts":"2026-12-07T01:11:07.343272Z","target":"shop","tool":"config_property","args":{"name":"shop.payment.timeout-ms"},"outcome":"ok","responseChars":408,"durationMs":11}
+{"ts":"2026-12-07T01:11:07.516132Z","target":"shop","tool":"config_property","args":{"name":"shop.checkout.payment-timeout"},"outcome":"ok","responseChars":414,"durationMs":16}
+{"ts":"2026-12-07T01:11:08.352909Z","target":"shop","tool":"config_property","args":{"name":"shop.checkout.timeout-ms"},"outcome":"ok","responseChars":618,"durationMs":10}

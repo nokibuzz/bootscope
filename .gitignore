@@ -12,3 +12,16 @@
 .env.*
 /logs/
 /demo/faulty-shop/logs/
+
+# Eval: keep transcripts, meta, audit and grades. Everything else is large or machine-specific.
+/eval/results/*.log
+/eval/results/pilot/
+/eval/results/*/jars/
+/eval/results/*/plugin/
+/eval/results/*/runs/*/logs/
+/eval/results/*/runs/*/dumps/
+/eval/results/*/runs/*/work/
+/eval/results/*/runs/*/mcp.json
+/eval/results/*/runs/*/bootscope.yml
+/eval/results/*/runs/*/stderr.txt
+__pycache__/

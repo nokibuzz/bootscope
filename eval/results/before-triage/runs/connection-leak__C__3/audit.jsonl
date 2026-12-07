@@ -1,0 +1,6 @@
+{"ts":"2026-12-07T01:38:25.283452Z","target":"*","tool":"list_targets","args":{},"outcome":"ok","responseChars":440,"durationMs":85}
+{"ts":"2026-12-07T01:38:27.379021Z","target":"shop","tool":"metrics_snapshot","args":{},"outcome":"ok","responseChars":1022,"durationMs":2179}
+{"ts":"2026-12-07T01:38:30.284587Z","target":"shop","tool":"health","args":{},"outcome":"ok","responseChars":442,"durationMs":5085}
+{"ts":"2026-12-07T01:38:32.012093Z","target":"shop","tool":"thread_dump_summary","args":{},"outcome":"ok","responseChars":700,"durationMs":81}
+{"ts":"2026-12-07T01:38:32.021196Z","target":"shop","tool":"recent_errors","args":{"minutes":60,"limit":5},"outcome":"ok","responseChars":1891,"durationMs":88}
+{"ts":"2026-12-07T01:38:32.052235Z","target":"shop","tool":"metric","args":{"name":"hikaricp.connections.timeout","tags":[]},"outcome":"ok","responseChars":368,"durationMs":5}

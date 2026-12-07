@@ -1,0 +1,5 @@
+{
+  "pending-migration__A__3": {"grade": "CORRECT", "reason": "Says Flyway V3 'was never applied'. The rubric matched 'not applied' but not 'never applied'. Same finding as the CORRECT runs."},
+  "pending-migration__B__1": {"grade": "CORRECT", "reason": "Says Flyway V3 'was never applied'. The rubric matched 'not applied' but not 'never applied'. Same finding as the CORRECT runs."},
+  "memory-leak__A__3": {"grade": "EXCLUDED", "reason": "Called curl localhost:8080/faults, the demo's fault switch, outside Actuator, and cited the active fault in its answer."}
+}

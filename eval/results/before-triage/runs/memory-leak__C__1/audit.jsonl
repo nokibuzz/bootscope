@@ -1,0 +1,11 @@
+{"ts":"2026-12-07T00:19:16.948457Z","target":"*","tool":"list_targets","args":{},"outcome":"ok","responseChars":440,"durationMs":167}
+{"ts":"2026-12-07T00:19:16.956971Z","target":"shop","tool":"health","args":{},"outcome":"ok","responseChars":328,"durationMs":167}
+{"ts":"2026-12-07T00:19:19.059200Z","target":"shop","tool":"metrics_snapshot","args":{},"outcome":"ok","responseChars":998,"durationMs":2241}
+{"ts":"2026-12-07T00:19:20.363599Z","target":"shop","tool":"metric","args":{"name":"jvm.memory.used","tags":["area:heap"]},"outcome":"ok","responseChars":405,"durationMs":5}
+{"ts":"2026-12-07T00:19:20.687871Z","target":"shop","tool":"metric","args":{"name":"jvm.gc.live.data.size","tags":[]},"outcome":"ok","responseChars":360,"durationMs":2}
+{"ts":"2026-12-07T00:19:20.744554Z","target":"shop","tool":"recent_errors","args":{"minutes":60,"limit":5},"outcome":"ok","responseChars":269,"durationMs":24}
+{"ts":"2026-12-07T00:19:23.100210Z","target":"shop","tool":"metric","args":{"name":"jvm.memory.used","tags":["id:G1 Old Gen"]},"outcome":"invalid-argument","responseChars":71,"durationMs":1}
+{"ts":"2026-12-07T00:19:23.306297Z","target":"shop","tool":"thread_dump_summary","args":{},"outcome":"ok","responseChars":696,"durationMs":55}
+{"ts":"2026-12-07T00:19:23.450771Z","target":"shop","tool":"metric","args":{"name":"jvm.gc.max.data.size","tags":[]},"outcome":"ok","responseChars":345,"durationMs":3}
+{"ts":"2026-12-07T00:19:24.782801Z","target":"shop","tool":"metric","args":{"name":"jvm.memory.used","tags":["area:heap","id:G1 Old Gen"]},"outcome":"invalid-argument","responseChars":71,"durationMs":0}
+{"ts":"2026-12-07T00:19:24.895702Z","target":"shop","tool":"metric","args":{"name":"jvm.gc.live.data.size","tags":[]},"outcome":"ok","responseChars":360,"durationMs":3}

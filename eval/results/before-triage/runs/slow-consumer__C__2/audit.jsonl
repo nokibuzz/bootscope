@@ -1,0 +1,8 @@
+{"ts":"2026-12-07T01:01:24.658343Z","target":"*","tool":"list_targets","args":{},"outcome":"ok","responseChars":440,"durationMs":91}
+{"ts":"2026-12-07T01:01:24.664041Z","target":"shop","tool":"health","args":{},"outcome":"ok","responseChars":328,"durationMs":96}
+{"ts":"2026-12-07T01:01:26.756088Z","target":"shop","tool":"metrics_snapshot","args":{},"outcome":"ok","responseChars":1107,"durationMs":2186}
+{"ts":"2026-12-07T01:01:28.702363Z","target":"shop","tool":"recent_errors","args":{"minutes":60,"limit":5},"outcome":"ok","responseChars":269,"durationMs":34}
+{"ts":"2026-12-07T01:01:28.727112Z","target":"shop","tool":"thread_dump_summary","args":{},"outcome":"ok","responseChars":639,"durationMs":61}
+{"ts":"2026-12-07T01:01:28.804020Z","target":"shop","tool":"config_property","args":{"name":"spring.kafka.consumer.max-poll-records"},"outcome":"ok","responseChars":660,"durationMs":40}
+{"ts":"2026-12-07T01:01:30.182183Z","target":"shop","tool":"metric","args":{"name":"kafka.consumer.fetch.manager.records.lag.max","tags":[]},"outcome":"ok","responseChars":699,"durationMs":9}
+{"ts":"2026-12-07T01:01:30.213287Z","target":"shop","tool":"scheduled_tasks","args":{},"outcome":"ok","responseChars":509,"durationMs":14}

@@ -1,0 +1,8 @@
+{
+  "name": "bootscope",
+  "version": "0.1.0",
+  "description": "Diagnosis workflow for running Spring Boot apps, built on the Bootscope MCP server.",
+  "author": { "name": "Petar Nojner", "url": "https://github.com/nokibuzz" },
+  "homepage": "https://github.com/nokibuzz/bootscope",
+  "license": "Apache-2.0"
+}

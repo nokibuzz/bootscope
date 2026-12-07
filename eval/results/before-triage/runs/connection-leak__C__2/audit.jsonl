@@ -1,0 +1,8 @@
+{"ts":"2026-12-07T01:07:05.535300Z","target":"*","tool":"list_targets","args":{},"outcome":"ok","responseChars":440,"durationMs":75}
+{"ts":"2026-12-07T01:07:07.624753Z","target":"shop","tool":"metrics_snapshot","args":{},"outcome":"ok","responseChars":1021,"durationMs":2163}
+{"ts":"2026-12-07T01:07:10.531012Z","target":"shop","tool":"health","args":{},"outcome":"ok","responseChars":442,"durationMs":5070}
+{"ts":"2026-12-07T01:07:11.711635Z","target":"shop","tool":"recent_errors","args":{"minutes":60,"limit":5},"outcome":"ok","responseChars":1891,"durationMs":54}
+{"ts":"2026-12-07T01:07:11.810353Z","target":"shop","tool":"thread_dump_summary","args":{},"outcome":"ok","responseChars":700,"durationMs":53}
+{"ts":"2026-12-07T01:07:11.961742Z","target":"shop","tool":"metric","args":{"name":"hikaricp.connections","tags":[]},"outcome":"ok","responseChars":347,"durationMs":4}
+{"ts":"2026-12-07T01:07:13.448150Z","target":"shop","tool":"metric","args":{"name":"hikaricp.connections.active","tags":[]},"outcome":"ok","responseChars":355,"durationMs":4}
+{"ts":"2026-12-07T01:07:13.650039Z","target":"shop","tool":"metric","args":{"name":"hikaricp.connections.usage","tags":[]},"outcome":"ok","responseChars":396,"durationMs":4}

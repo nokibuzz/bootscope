@@ -1,0 +1,3 @@
+{"ts":"2026-12-07T01:45:02.186584Z","target":"*","tool":"list_targets","args":{},"outcome":"ok","responseChars":440,"durationMs":110}
+{"ts":"2026-12-07T01:45:02.209464Z","target":"shop","tool":"loggers","args":{"packages":[]},"outcome":"ok","responseChars":835,"durationMs":97}
+{"ts":"2026-12-07T01:45:02.459570Z","target":"shop","tool":"recent_errors","args":{"minutes":15,"limit":5},"outcome":"ok","responseChars":680,"durationMs":380}

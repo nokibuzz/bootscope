@@ -1,0 +1,7 @@
+{"ts":"2026-12-07T01:17:26.472611Z","target":"*","tool":"list_targets","args":{},"outcome":"ok","responseChars":440,"durationMs":201}
+{"ts":"2026-12-07T01:17:26.482228Z","target":"shop","tool":"health","args":{},"outcome":"ok","responseChars":328,"durationMs":207}
+{"ts":"2026-12-07T01:17:28.659517Z","target":"shop","tool":"metrics_snapshot","args":{},"outcome":"ok","responseChars":1064,"durationMs":2382}
+{"ts":"2026-12-07T01:17:30.872040Z","target":"shop","tool":"thread_dump_summary","args":{},"outcome":"ok","responseChars":877,"durationMs":170}
+{"ts":"2026-12-07T01:17:31.049663Z","target":"shop","tool":"recent_errors","args":{"minutes":60,"limit":5},"outcome":"ok","responseChars":269,"durationMs":83}
+{"ts":"2026-12-07T01:17:31.121456Z","target":"shop","tool":"metric","args":{"name":"jvm.gc.live.data.size","tags":[]},"outcome":"ok","responseChars":359,"durationMs":12}
+{"ts":"2026-12-07T01:17:33.260823Z","target":"shop","tool":"metrics_snapshot","args":{},"outcome":"ok","responseChars":1064,"durationMs":2084}

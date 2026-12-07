@@ -5,6 +5,7 @@ import io.github.nokibuzz.bootscope.core.actuator.ActuatorException;
 import io.github.nokibuzz.bootscope.core.actuator.ActuatorResponse;
 import io.github.nokibuzz.bootscope.core.audit.AuditLog;
 import io.github.nokibuzz.bootscope.core.config.Settings;
+import io.github.nokibuzz.bootscope.core.env.ConfigOverrides;
 import io.github.nokibuzz.bootscope.core.env.ConfigProperty;
 import io.github.nokibuzz.bootscope.core.health.HealthSummarizer;
 import io.github.nokibuzz.bootscope.core.inspect.AppInfo;
@@ -27,6 +28,7 @@ import io.github.nokibuzz.bootscope.core.target.Target;
 import io.github.nokibuzz.bootscope.core.target.TargetRegistry;
 import io.github.nokibuzz.bootscope.core.threads.ThreadDumpAnalyzer;
 import io.github.nokibuzz.bootscope.core.threads.ThreadDumpSummarizer;
+import io.github.nokibuzz.bootscope.core.triage.Triage;
 import java.nio.file.Path;
 import java.time.Clock;
 import java.time.Duration;
@@ -55,6 +57,9 @@ import tools.jackson.databind.JsonNode;
 public final class BootscopeService {
 
     static final int LOG_TAIL_BYTES = 512 * 1024;
+    static final int TRIAGE_ERROR_MINUTES = 15;
+    /** Triage merges six summaries, so it gets a larger budget than a single tool. */
+    static final int TRIAGE_MIN_TOKENS = 1200;
     private static final Pattern METRIC_NAME = Pattern.compile("[A-Za-z0-9._-]{1,200}");
     private static final Pattern PROPERTY_NAME = Pattern.compile("[A-Za-z0-9._\\[\\]-]{1,200}");
     private static final Pattern TAG = Pattern.compile("[A-Za-z0-9._-]{1,100}:[^\\s&]{1,200}");
@@ -72,6 +77,8 @@ public final class BootscopeService {
     private final RecentErrors recentErrors;
     private final ConfigProperty configProperty;
     private final ThreadDumpAnalyzer threadAnalyzer = new ThreadDumpAnalyzer();
+    private final java.util.concurrent.ExecutorService triageExecutor =
+            java.util.concurrent.Executors.newVirtualThreadPerTaskExecutor();
 
     public BootscopeService(Settings settings, ActuatorClient client, Clock clock) {
         this.targets = new TargetRegistry(settings.targets());
@@ -134,29 +141,11 @@ public final class BootscopeService {
     }
 
     public String health(String target) {
-        return execute("health", target, Map.of(), t -> {
-            ActuatorResponse r = require(t, client.get(t, "/health"), "health");
-            return health.summarize(t.name(), r.body(), r.bytes());
-        });
+        return execute("health", target, Map.of(), this::healthResult);
     }
 
     public String metricsSnapshot(String target) {
-        return execute("metrics_snapshot", target, Map.of(), t -> {
-            ActuatorResponse index = require(t, client.get(t, "/metrics"), "metrics");
-            AtomicInteger bytes = new AtomicInteger(index.bytes());
-            Map<String, JsonNode> values = new HashMap<>();
-            for (MetricQuery q : MetricsSnapshot.IN_FLIGHT) {
-                values.putAll(fetch(t, List.of(q), bytes));
-            }
-            values.putAll(fetch(t, MetricsSnapshot.PHASE_ONE, bytes));
-            values.putAll(fetch(t, List.of(MetricsSnapshot.GC_ALLOCATED_QUERY), bytes));
-            values.putAll(fetch(t, MetricsSnapshot.phaseTwo(new MetricValues(values)), bytes));
-            // Second sample for recent GC rates. Counters since start hide a problem that began a minute ago.
-            sleep(Duration.ofSeconds(MetricsSnapshot.SAMPLE_SECONDS));
-            fetch(t, MetricsSnapshot.RATE_SAMPLES, bytes)
-                    .forEach((key, node) -> values.put(key + "#2", node));
-            return MetricsSnapshot.summarize(t.name(), new MetricValues(values), bytes.get());
-        });
+        return execute("metrics_snapshot", target, Map.of(), t -> metricsResult(t, readInFlight(t)));
     }
 
     public String metric(String target, String name, List<String> tags) {
@@ -185,15 +174,7 @@ public final class BootscopeService {
     }
 
     public String threadDumpSummary(String target) {
-        return execute("thread_dump_summary", target, Map.of(), t -> {
-            ActuatorResponse r = require(t, client.get(t, "/threaddump"), "threaddump");
-            if (!r.body().has("threads")) {
-                throw new ActuatorException("Target '" + t.name() + "' returned a thread dump that is not JSON");
-            }
-            Path saved = dumps.save(t.name(), "threaddump", "json", r.raw());
-            return ThreadDumpSummarizer.summarize(t.name(), threadAnalyzer.analyze(r.body()), r.bytes())
-                    .reference(saved.toString());
-        });
+        return execute("thread_dump_summary", target, Map.of(), this::threadsResult);
     }
 
     public String recentErrors(String target, Integer minutes, Integer limit) {
@@ -206,15 +187,7 @@ public final class BootscopeService {
             if (max < 1 || max > 20) {
                 throw new InvalidArgumentException("limit must be between 1 and 20");
             }
-            ActuatorResponse r = client.getText(t, "/logfile", LOG_TAIL_BYTES);
-            if (!r.found()) {
-                throw new ActuatorException("Target '" + t.name() + "' does not expose /actuator/logfile. "
-                        + "The app needs logging.file.name (or logging.file.path) and 'logfile' in management.endpoints.web.exposure.include.");
-            }
-            boolean partial = r.status() == 206;
-            long total = partial ? totalFromContentRange(r) : r.bytes();
-            return recentErrors.summarize(t.name(), r.raw(), partial, clock.instant(), Duration.ofMinutes(window), max,
-                    r.bytes(), total);
+            return errorsResult(t, window, max);
         });
     }
 
@@ -254,18 +227,7 @@ public final class BootscopeService {
     }
 
     public String migrations(String target) {
-        return execute("migrations", target, Map.of(), t -> {
-            ActuatorResponse flyway = client.get(t, "/flyway");
-            if (flyway.found()) {
-                return Migrations.flyway(t.name(), flyway.body(), flyway.bytes());
-            }
-            ActuatorResponse liquibase = client.get(t, "/liquibase");
-            if (liquibase.found()) {
-                return Migrations.liquibase(t.name(), liquibase.body(), liquibase.bytes());
-            }
-            throw new ActuatorException("Target '" + t.name() + "' exposes neither /actuator/flyway nor /actuator/liquibase. "
-                    + "Either the app has no migration tool, or the endpoint is not in management.endpoints.web.exposure.include.");
-        });
+        return execute("migrations", target, Map.of(), this::migrationsResult);
     }
 
     public String httpMappings(String target, String filter) {
@@ -300,6 +262,116 @@ public final class BootscopeService {
         });
     }
 
+    /**
+     * The first look in one call: health, vital signs, threads, recent errors, migrations and config
+     * overrides, read in parallel and ranked cause before symptom. Each part that cannot run (endpoint
+     * not exposed, timeout) is listed as "could not check", never guessed.
+     */
+    public String triage(String target) {
+        return execute("triage", target, Map.of(), t -> {
+            // In-flight request metrics first and alone, so Bootscope's own parallel reads do not count as load.
+            Map<String, JsonNode> inFlight = readInFlight(t);
+            List<String> areas = List.of("health", "metrics", "threads", "errors", "migrations", "config");
+            List<CompletableFuture<Triage.Section>> parts = new ArrayList<>();
+            for (String area : areas) {
+                parts.add(CompletableFuture.supplyAsync(() -> section(area, () -> switch (area) {
+                    case "health" -> healthResult(t);
+                    case "metrics" -> metricsResult(t, inFlight);
+                    case "threads" -> threadsResult(t);
+                    case "errors" -> errorsResult(t, TRIAGE_ERROR_MINUTES, 3);
+                    case "migrations" -> migrationsResult(t);
+                    default -> configOverridesResult(t);
+                }), triageExecutor));
+            }
+            return Triage.combine(t.name(), parts.stream().map(CompletableFuture::join).toList());
+        }, Math.max(maxResponseTokens, TRIAGE_MIN_TOKENS));
+    }
+
+    private Triage.Section section(String area, java.util.function.Supplier<ToolResult> call) {
+        try {
+            return Triage.Section.of(area, call.get());
+        } catch (ActuatorException | InvalidArgumentException e) {
+            return Triage.Section.unavailable(area, firstSentence(masker.scrub(e.getMessage()).text()));
+        } catch (RuntimeException e) {
+            return Triage.Section.unavailable(area, "read failed: " + rootMessage(e));
+        }
+    }
+
+    private static String firstSentence(String s) {
+        int dot = s.indexOf(". ");
+        return dot > 0 ? s.substring(0, dot) : s;
+    }
+
+    // --- summaries shared by the tools and by triage ---------------------------------------------
+
+    private ToolResult healthResult(Target t) {
+        ActuatorResponse r = require(t, client.get(t, "/health"), "health");
+        return health.summarize(t.name(), r.body(), r.bytes());
+    }
+
+    private Map<String, JsonNode> readInFlight(Target t) {
+        Map<String, JsonNode> values = new HashMap<>();
+        AtomicInteger ignored = new AtomicInteger();
+        for (MetricQuery q : MetricsSnapshot.IN_FLIGHT) {
+            values.putAll(fetch(t, List.of(q), ignored));
+        }
+        return values;
+    }
+
+    private ToolResult metricsResult(Target t, Map<String, JsonNode> inFlight) {
+        ActuatorResponse index = require(t, client.get(t, "/metrics"), "metrics");
+        AtomicInteger bytes = new AtomicInteger(index.bytes());
+        Map<String, JsonNode> values = new HashMap<>(inFlight);
+        values.putAll(fetch(t, MetricsSnapshot.PHASE_ONE, bytes));
+        values.putAll(fetch(t, List.of(MetricsSnapshot.GC_ALLOCATED_QUERY), bytes));
+        values.putAll(fetch(t, MetricsSnapshot.phaseTwo(new MetricValues(values)), bytes));
+        // Second sample for recent GC rates. Counters since start hide a problem that began a minute ago.
+        sleep(Duration.ofSeconds(MetricsSnapshot.SAMPLE_SECONDS));
+        fetch(t, MetricsSnapshot.RATE_SAMPLES, bytes)
+                .forEach((key, node) -> values.put(key + "#2", node));
+        return MetricsSnapshot.summarize(t.name(), new MetricValues(values), bytes.get());
+    }
+
+    private ToolResult threadsResult(Target t) {
+        ActuatorResponse r = require(t, client.get(t, "/threaddump"), "threaddump");
+        if (!r.body().has("threads")) {
+            throw new ActuatorException("Target '" + t.name() + "' returned a thread dump that is not JSON");
+        }
+        Path saved = dumps.save(t.name(), "threaddump", "json", r.raw());
+        return ThreadDumpSummarizer.summarize(t.name(), threadAnalyzer.analyze(r.body()), r.bytes())
+                .reference(saved.toString());
+    }
+
+    private ToolResult errorsResult(Target t, int window, int max) {
+        ActuatorResponse r = client.getText(t, "/logfile", LOG_TAIL_BYTES);
+        if (!r.found()) {
+            throw new ActuatorException("Target '" + t.name() + "' does not expose /actuator/logfile. "
+                    + "The app needs logging.file.name (or logging.file.path) and 'logfile' in management.endpoints.web.exposure.include.");
+        }
+        boolean partial = r.status() == 206;
+        long total = partial ? totalFromContentRange(r) : r.bytes();
+        return recentErrors.summarize(t.name(), r.raw(), partial, clock.instant(), Duration.ofMinutes(window), max,
+                r.bytes(), total);
+    }
+
+    private ToolResult migrationsResult(Target t) {
+        ActuatorResponse flyway = client.get(t, "/flyway");
+        if (flyway.found()) {
+            return Migrations.flyway(t.name(), flyway.body(), flyway.bytes());
+        }
+        ActuatorResponse liquibase = client.get(t, "/liquibase");
+        if (liquibase.found()) {
+            return Migrations.liquibase(t.name(), liquibase.body(), liquibase.bytes());
+        }
+        throw new ActuatorException("Target '" + t.name() + "' exposes neither /actuator/flyway nor /actuator/liquibase. "
+                + "Either the app has no migration tool, or the endpoint is not in management.endpoints.web.exposure.include.");
+    }
+
+    private ToolResult configOverridesResult(Target t) {
+        ActuatorResponse r = require(t, client.get(t, "/env"), "env");
+        return ConfigOverrides.summarize(t.name(), r.body(), masker, r.bytes());
+    }
+
     // --- shared pipeline -------------------------------------------------------------------------
 
     private interface ToolCall {
@@ -307,6 +379,10 @@ public final class BootscopeService {
     }
 
     private String execute(String tool, String targetName, Map<String, ?> args, ToolCall call) {
+        return execute(tool, targetName, args, call, maxResponseTokens);
+    }
+
+    private String execute(String tool, String targetName, Map<String, ?> args, ToolCall call, int budget) {
         long start = clock.millis();
         if (disabledTools.contains(tool)) {
             audit.record(String.valueOf(targetName), tool, args, "disabled", 0, 0);
@@ -332,7 +408,7 @@ public final class BootscopeService {
             if (masked > 0) {
                 result.line("(" + masked + " secret-looking value(s) masked by Bootscope)");
             }
-            out = result.render(maxResponseTokens);
+            out = result.render(budget);
         } catch (InvalidArgumentException e) {
             outcome = "invalid-argument";
             out = tool + " failed: " + e.getMessage();

@@ -1,0 +1,2 @@
+{"ts":"2026-12-07T12:54:50.462894Z","target":"shop","tool":"triage","args":{},"outcome":"ok","responseChars":1521,"durationMs":2985}
+{"ts":"2026-12-07T12:54:51.680607Z","target":"shop","tool":"thread_dump_summary","args":{},"outcome":"ok","responseChars":1608,"durationMs":220}

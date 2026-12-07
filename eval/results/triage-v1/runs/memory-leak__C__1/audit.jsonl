@@ -1,0 +1,2 @@
+{"ts":"2026-12-07T11:38:10.782021Z","target":"shop","tool":"triage","args":{},"outcome":"ok","responseChars":1555,"durationMs":2242}
+{"ts":"2026-12-07T11:38:13.166328Z","target":"shop","tool":"metric","args":{"name":"jvm.memory.used","tags":["area:heap"]},"outcome":"ok","responseChars":405,"durationMs":4}

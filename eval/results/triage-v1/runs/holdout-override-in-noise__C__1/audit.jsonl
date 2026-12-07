@@ -1,0 +1,2 @@
+{"ts":"2026-12-07T12:14:29.502356Z","target":"shop","tool":"triage","args":{},"outcome":"ok","responseChars":1972,"durationMs":2263}
+{"ts":"2026-12-07T12:14:30.757062Z","target":"shop","tool":"config_property","args":{"name":"shop.checkout.timeout-ms"},"outcome":"ok","responseChars":618,"durationMs":13}

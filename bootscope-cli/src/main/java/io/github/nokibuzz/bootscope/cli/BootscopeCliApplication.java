@@ -11,13 +11,17 @@ import org.springframework.boot.context.properties.EnableConfigurationProperties
  *
  * <p>Usage: {@code java -jar bootscope.jar --target http://localhost:8080/actuator}, or
  * {@code --config bootscope.yml} for several apps, auth and policy. {@code --target} can be repeated
- * and combined with {@code --config}.
+ * and combined with {@code --config}. With {@code --call <tool>}, Bootscope runs one tool, prints
+ * the answer and exits (see {@link OneShot}).
  */
 @SpringBootApplication
 @EnableConfigurationProperties(BootscopeProperties.class)
 public class BootscopeCliApplication {
 
     public static void main(String[] args) {
+        if (OneShot.requested(args)) {
+            System.exit(OneShot.run(args));
+        }
         SpringApplication.run(BootscopeCliApplication.class, translateArgs(args));
     }
 
