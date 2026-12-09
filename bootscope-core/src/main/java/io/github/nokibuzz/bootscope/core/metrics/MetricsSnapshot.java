@@ -45,8 +45,11 @@ public final class MetricsSnapshot {
     static final double KAFKA_POLL_GAP_WARN_SECONDS = 15;
     public static final MetricQuery GC_ALLOCATED_QUERY = GC_ALLOCATED;
 
-    /** Read twice, {@link #SAMPLE_SECONDS} apart, to get recent rates instead of averages since start. */
-    public static final List<MetricQuery> RATE_SAMPLES = List.of(GC_PAUSE, GC_ALLOCATED);
+    /**
+     * Read twice, {@link #SAMPLE_SECONDS} apart: recent GC rates instead of averages since start, and BLOCKED
+     * threads, which come and go in a healthy app and only matter when they stay.
+     */
+    public static final List<MetricQuery> RATE_SAMPLES = List.of(GC_PAUSE, GC_ALLOCATED, THREADS_BLOCKED);
     public static final int SAMPLE_SECONDS = 2;
     /** Keys for the second sample: the same query with a marker, so both samples fit in one map. */
     public static String secondSampleKey(MetricQuery q) {
@@ -194,8 +197,14 @@ public final class MetricsSnapshot {
             OptionalDouble blocked = v.value(THREADS_BLOCKED);
             blocked.ifPresent(b -> line.append(", ").append(Text.num(b)).append(" BLOCKED"));
             v.value(THREADS_WAITING).ifPresent(w -> line.append(", ").append(Text.num(w)).append(" WAITING"));
-            boolean warn = blocked.isPresent() && blocked.getAsDouble() >= 2;
-            line.append(note(warn, "2+ threads BLOCKED on monitors; run thread_dump_summary", suspicious, "threads"));
+            // A single read can catch threads that wait a moment for a monitor, for example at startup.
+            // With a second read, warn only when 2+ threads are still BLOCKED SAMPLE_SECONDS later.
+            OptionalDouble blockedLater = v.stat2(THREADS_BLOCKED, "VALUE");
+            blockedLater.ifPresent(b -> line.append(" (").append(Text.num(b)).append(" BLOCKED ")
+                    .append(SAMPLE_SECONDS).append(" s later)"));
+            boolean warn = blocked.isPresent() && blocked.getAsDouble() >= 2
+                    && (blockedLater.isEmpty() || blockedLater.getAsDouble() >= 2);
+            line.append(note(warn, "2+ threads stay BLOCKED on monitors; run thread_dump_summary", suspicious, "threads"));
             lines.add(line.toString());
         } else {
             missing.add("jvm.threads.*");

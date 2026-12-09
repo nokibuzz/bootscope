@@ -66,7 +66,7 @@ class TriageTest {
     @Test
     void blockedThreadsWithACleanDumpAreDemotedBelowAnErrorFlood() {
         ToolResult r = Triage.combine("shop", List.of(healthUp(),
-                metrics("Threads: 48 live, 10 BLOCKED -> SUSPICIOUS: 2+ threads BLOCKED on monitors"),
+                metrics("Threads: 48 live, 10 BLOCKED -> SUSPICIOUS: 2+ threads stay BLOCKED on monitors"),
                 threads("No deadlock. No saturated pool."),
                 errors("828 ERROR and 0 WARN events in the last 15 min, 1 distinct signature(s).", "Inventory sync failed")));
 

@@ -36,6 +36,31 @@ class MetricsSnapshotTest {
     }
 
     @Test
+    void blockedThreadsThatClearWithinTheSampleAreNotSuspicious() {
+        Map<String, tools.jackson.databind.JsonNode> map = new java.util.HashMap<>();
+        map.put("jvm.threads.live", m("VALUE", "56"));
+        map.put(MetricsSnapshot.THREADS_BLOCKED.key(), m("VALUE", "2"));
+        map.put(MetricsSnapshot.secondSampleKey(MetricsSnapshot.THREADS_BLOCKED), m("VALUE", "0"));
+        ToolResult r = MetricsSnapshot.summarize("shop", new MetricValues(map), 0);
+
+        assertThat(r.verdict()).isEqualTo("No vital sign looks suspicious.");
+        assertThat(r.lines()).anySatisfy(l -> assertThat(l)
+                .contains("2 BLOCKED").contains("(0 BLOCKED 2 s later)").endsWith("-> ok"));
+    }
+
+    @Test
+    void blockedThreadsThatStayAreSuspicious() {
+        Map<String, tools.jackson.databind.JsonNode> map = new java.util.HashMap<>();
+        map.put("jvm.threads.live", m("VALUE", "56"));
+        map.put(MetricsSnapshot.THREADS_BLOCKED.key(), m("VALUE", "3"));
+        map.put(MetricsSnapshot.secondSampleKey(MetricsSnapshot.THREADS_BLOCKED), m("VALUE", "4"));
+        ToolResult r = MetricsSnapshot.summarize("shop", new MetricValues(map), 0);
+
+        assertThat(r.verdict()).contains("threads");
+        assertThat(r.lines()).anySatisfy(l -> assertThat(l).contains("(4 BLOCKED 2 s later)").contains("stay BLOCKED"));
+    }
+
+    @Test
     void saysWhichMetricsAreNotExposedInsteadOfGuessing() {
         ToolResult r = MetricsSnapshot.summarize("shop", new MetricValues(Map.of()), 0);
 
