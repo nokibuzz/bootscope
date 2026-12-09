@@ -36,9 +36,8 @@ jobs:
           [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "Not a release tag: $TAG"; exit 1; }
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
           echo "version=${TAG#v}" >> "$GITHUB_OUTPUT"
+      # Packaging files come from main, so a fix to them also works for an older release. The jar comes from the tag.
       - uses: actions/checkout@v7
-        with:
-          ref: ${{ steps.tag.outputs.tag }}
       - name: Download the released jar
         env:
           GH_TOKEN: ${{ github.token }}
