@@ -131,6 +131,14 @@ jbang bootscope@nokibuzz/bootscope --target http://localhost:8080/actuator
 
 Or build it: `./mvnw -q package -DskipTests -DskipITs` (the jar is `bootscope-cli/target/bootscope.jar`).
 
+Or use the container image, which the [MCP Registry](https://registry.modelcontextprotocol.io) lists as
+`io.github.nokibuzz/bootscope`. Inside a container, `localhost` is the container itself, so use
+`host.docker.internal` for an app on your machine:
+
+```bash
+docker run -i --rm ghcr.io/nokibuzz/bootscope:0.1.0 --target http://host.docker.internal:8080/actuator
+```
+
 ### 2. Connect your agent
 
 Claude Code:
@@ -278,7 +286,8 @@ Full model: [ADR-002](docs/adr/ADR-002-safety-model.md).
 ## Eval
 
 Does Bootscope help, compared with an agent that runs `curl` against Actuator? [EVAL.md](EVAL.md) has the
-method, the numbers and every failure.
+method, the numbers and every failure. The story of how the eval changed the design is in
+[Turns, not tokens: how an eval cut my MCP server to one call](https://dev.to/petar_nojner_944433a/turns-not-tokens-how-an-eval-cut-my-mcp-server-to-one-call-3i1j).
 
 On 13 injected faults, 3 of them with two faults at once, 3 runs each, with Claude Sonnet 5.5:
 

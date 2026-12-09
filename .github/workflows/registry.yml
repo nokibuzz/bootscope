@@ -1,0 +1,80 @@
+name: Registry
+
+# Publishes the container image to ghcr.io and the server entry to the MCP Registry.
+# Runs after the Release workflow, or by hand for an existing tag.
+on:
+  workflow_run:
+    workflows: [Release]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag, for example v0.1.0
+        required: true
+
+permissions:
+  contents: read
+  packages: write
+  id-token: write
+
+env:
+  IMAGE: ghcr.io/nokibuzz/bootscope
+  MCP_PUBLISHER_VERSION: v1.8.23
+
+jobs:
+  publish:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Resolve tag
+        id: tag
+        env:
+          INPUT_TAG: ${{ inputs.tag }}
+          RUN_TAG: ${{ github.event.workflow_run.head_branch }}
+        run: |
+          TAG="${INPUT_TAG:-$RUN_TAG}"
+          [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "Not a release tag: $TAG"; exit 1; }
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "version=${TAG#v}" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ steps.tag.outputs.tag }}
+      - name: Download the released jar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir ctx
+          gh release download "${{ steps.tag.outputs.tag }}" --dir ctx --pattern 'bootscope.jar*'
+          (cd ctx && sha256sum -c bootscope.jar.sha256)
+          cp packaging/oci/Dockerfile ctx/
+      - uses: docker/setup-qemu-action@v4
+      - uses: docker/setup-buildx-action@v4
+      - uses: docker/login-action@v4
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ github.token }}
+      - uses: docker/build-push-action@v7
+        with:
+          context: ctx
+          platforms: linux/amd64,linux/arm64
+          build-args: VERSION=${{ steps.tag.outputs.version }}
+          push: true
+          tags: |
+            ${{ env.IMAGE }}:${{ steps.tag.outputs.version }}
+            ${{ env.IMAGE }}:latest
+      - name: Set the version in server.json
+        env:
+          VERSION: ${{ steps.tag.outputs.version }}
+        run: |
+          jq --arg v "$VERSION" --arg id "$IMAGE:$VERSION" \
+            '.version = $v | .packages[0].identifier = $id' server.json > server.tmp && mv server.tmp server.json
+          cat server.json
+      - name: Publish to the MCP Registry
+        run: |
+          curl -fsSL -o mcp-publisher.tar.gz "https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}/mcp-publisher_linux_amd64.tar.gz"
+          curl -fsSL -o checksums.txt "https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}/registry_${MCP_PUBLISHER_VERSION#v}_checksums.txt"
+          grep ' mcp-publisher_linux_amd64.tar.gz$' checksums.txt | sed 's/mcp-publisher_linux_amd64.tar.gz/mcp-publisher.tar.gz/' | sha256sum -c
+          tar -xzf mcp-publisher.tar.gz mcp-publisher
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish

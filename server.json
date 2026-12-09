@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.nokibuzz/bootscope",
+  "title": "Bootscope",
+  "description": "Read-only diagnosis of a running Spring Boot app through Actuator. Secrets are masked.",
+  "repository": {
+    "url": "https://github.com/nokibuzz/bootscope",
+    "source": "github"
+  },
+  "websiteUrl": "https://github.com/nokibuzz/bootscope",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/nokibuzz/bootscope:0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "named",
+          "name": "--target",
+          "description": "Actuator base URL of the app, or name=URL. From Docker, use host.docker.internal instead of localhost.",
+          "isRequired": true,
+          "isRepeated": true,
+          "format": "string",
+          "placeholder": "http://host.docker.internal:8080/actuator"
+        }
+      ]
+    }
+  ]
+}
