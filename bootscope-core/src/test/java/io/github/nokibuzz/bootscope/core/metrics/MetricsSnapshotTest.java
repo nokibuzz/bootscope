@@ -61,6 +61,28 @@ class MetricsSnapshotTest {
     }
 
     @Test
+    void aCpuSpikeThatEndsWithinTheSampleIsNotSuspicious() {
+        Map<String, tools.jackson.databind.JsonNode> map = new java.util.HashMap<>();
+        map.put("process.cpu.usage", m("VALUE", "1.0"));
+        map.put(MetricsSnapshot.secondSampleKey(MetricsSnapshot.CPU), m("VALUE", "0.2"));
+        ToolResult r = MetricsSnapshot.summarize("shop", new MetricValues(map), 0);
+
+        assertThat(r.verdict()).isEqualTo("No vital sign looks suspicious.");
+        assertThat(r.lines()).anySatisfy(l -> assertThat(l).startsWith("Process CPU: 100% (20% 2 s later)").endsWith("-> ok"));
+    }
+
+    @Test
+    void cpuThatStaysHighIsSuspicious() {
+        Map<String, tools.jackson.databind.JsonNode> map = new java.util.HashMap<>();
+        map.put("process.cpu.usage", m("VALUE", "0.97"));
+        map.put(MetricsSnapshot.secondSampleKey(MetricsSnapshot.CPU), m("VALUE", "0.95"));
+        ToolResult r = MetricsSnapshot.summarize("shop", new MetricValues(map), 0);
+
+        assertThat(r.verdict()).contains("cpu");
+        assertThat(r.lines()).anySatisfy(l -> assertThat(l).contains("CPU stays above 90%"));
+    }
+
+    @Test
     void saysWhichMetricsAreNotExposedInsteadOfGuessing() {
         ToolResult r = MetricsSnapshot.summarize("shop", new MetricValues(Map.of()), 0);
 

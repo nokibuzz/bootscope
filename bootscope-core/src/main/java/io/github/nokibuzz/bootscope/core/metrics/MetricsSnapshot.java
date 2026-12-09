@@ -46,10 +46,10 @@ public final class MetricsSnapshot {
     public static final MetricQuery GC_ALLOCATED_QUERY = GC_ALLOCATED;
 
     /**
-     * Read twice, {@link #SAMPLE_SECONDS} apart: recent GC rates instead of averages since start, and BLOCKED
-     * threads, which come and go in a healthy app and only matter when they stay.
+     * Read twice, {@link #SAMPLE_SECONDS} apart: recent GC rates instead of averages since start, and CPU and
+     * BLOCKED threads, which spike for a moment in a healthy app (startup, JIT) and only matter when they stay.
      */
-    public static final List<MetricQuery> RATE_SAMPLES = List.of(GC_PAUSE, GC_ALLOCATED, THREADS_BLOCKED);
+    public static final List<MetricQuery> RATE_SAMPLES = List.of(GC_PAUSE, GC_ALLOCATED, THREADS_BLOCKED, CPU);
     public static final int SAMPLE_SECONDS = 2;
     /** Keys for the second sample: the same query with a marker, so both samples fit in one map. */
     public static String secondSampleKey(MetricQuery q) {
@@ -185,9 +185,14 @@ public final class MetricsSnapshot {
         }
 
         // CPU
-        v.value(CPU).ifPresentOrElse(
-                cpu -> lines.add("Process CPU: " + Text.pct(cpu) + note(cpu >= CPU_WARN, "CPU above " + Text.pct(CPU_WARN), suspicious, "cpu")),
-                () -> missing.add("process.cpu.usage"));
+        v.value(CPU).ifPresentOrElse(cpu -> {
+            // Warn only when CPU is still high SAMPLE_SECONDS later, so a startup or JIT spike is not a finding.
+            OptionalDouble later = v.stat2(CPU, "VALUE");
+            String text = "Process CPU: " + Text.pct(cpu)
+                    + later.stream().mapToObj(c -> " (" + Text.pct(c) + " " + SAMPLE_SECONDS + " s later)").findFirst().orElse("");
+            boolean warn = cpu >= CPU_WARN && (later.isEmpty() || later.getAsDouble() >= CPU_WARN);
+            lines.add(text + note(warn, "CPU stays above " + Text.pct(CPU_WARN), suspicious, "cpu"));
+        }, () -> missing.add("process.cpu.usage"));
 
         // Threads
         OptionalDouble live = v.value(THREADS_LIVE);
