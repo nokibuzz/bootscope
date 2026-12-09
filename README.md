@@ -5,6 +5,7 @@
 [![CI](https://github.com/nokibuzz/bootscope/actions/workflows/ci.yml/badge.svg)](https://github.com/nokibuzz/bootscope/actions/workflows/ci.yml)
 ![Java 21](https://img.shields.io/badge/Java-21-blue)
 ![License](https://img.shields.io/badge/license-Apache--2.0-green)
+[![nokibuzz/bootscope MCP server](https://glama.ai/mcp/servers/nokibuzz/bootscope/badges/score.svg)](https://glama.ai/mcp/servers/nokibuzz/bootscope)
 
 When a Spring Boot service misbehaves, a coding agent has two bad options. It guesses from the source
 code, or it runs `curl` against Actuator and puts a 400 KB thread dump into its context. Bootscope reads
