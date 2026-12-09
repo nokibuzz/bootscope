@@ -28,7 +28,7 @@ The in-flight request metrics are read first and alone, so Bootscope's own reque
 DOWN and a migration that is not applied rank above a full pool. A full pool ranks above HTTP errors. Some
 rules need two areas:
 
-- A config override whose value appears in the top error sample becomes the top finding.
+- A config override whose value appears in an error sample becomes the top finding, with that error quoted.
 - `db` DOWN in health, together with a full DB pool, is marked as a symptom of the pool.
 - BLOCKED threads in the metrics, with a thread dump that shows no deadlock and no full pool, rank low.
 - A flood of log events (100 or more in the window) ranks above a few events.
