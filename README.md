@@ -16,21 +16,25 @@ $ bootscope --target http://localhost:8080/actuator --call triage
 
 Verdict: 3 finding(s). Most likely cause first: [config] Runtime override: shop.checkout.timeout-ms = "5"
 from 'file:/etc/faulty-shop/overrides.properties', packaged value "2000" in application.properties.
-The overridden value appears in the top error sample.
+The overridden value appears in this error: 41x WARN CheckoutService: Checkout <x> timed out after <x> ms
+waiting for payment authorization | sample: …
 Findings, cause before symptom:
-1. [config] Runtime override: shop.checkout.timeout-ms = "5" ... The overridden value appears in the top error sample.
-2. [errors] 0 ERROR and 639 WARN events in the last 15 min, 1 distinct signature(s). Most frequent: 639x
+1. [config] Runtime override: shop.checkout.timeout-ms = "5" ... | sample: Checkout 95e4dfe0 timed out
+   after 5 ms waiting for payment authorization
+2. [errors] 0 ERROR and 41 WARN events in the last 15 min, 1 distinct signature(s). Most frequent: 41x
    CheckoutService: Checkout <x> timed out after <x> ms waiting for payment authorization.
-3. [metrics] HTTP server: 2895 requests, 5xx 22% -> SUSPICIOUS: 5xx rate above 5%
-Looks normal: health UP, all 7 components are UP; heap, live data after gc, gc, process cpu, threads,
-executor 'checkout', db pool (hikari), kafka consumer lag; threads: no deadlock, no saturated pool;
-migrations: all 3 flyway migrations are applied.
-To confirm or get detail: config_property shop.checkout.timeout-ms; recent_errors.
-(summarized from 397780 bytes of Actuator output)
+3. [metrics] HTTP server: 154 requests since start, avg 13 ms, recent max 181 ms, 5xx 27% -> SUSPICIOUS:
+   5xx rate above 5%
+Looks normal: health UP, all 7 components are UP; heap, live data after gc, gc (last 2 s), process cpu,
+threads, in-flight, executors, db pool (hikari), kafka consumer polling; threads: no deadlock, no saturated
+pool; migrations: all 3 flyway migrations are applied.
+To confirm or get detail: config_property shop.checkout.timeout-ms; recent_errors (all groups, longer window).
+(summarized from 171906 bytes of Actuator output)
 ```
 
-*(Real output from the bundled `faulty-shop` demo with fault 8 on, shortened. One call, about 2.5 s,
-about 500 tokens instead of 400 KB of raw Actuator output.)*
+*(Real output from the bundled `faulty-shop` demo with fault 8 on, shortened. One call, about 3.5 s with
+JVM start, about 500 tokens instead of 170 KB of raw Actuator output. Under heavier traffic the raw
+output grows to about 400 KB.)*
 
 ![Bootscope finds a runtime config override in the faulty-shop demo](docs/demo/bootscope.gif)
 
